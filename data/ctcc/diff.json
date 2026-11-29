@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T02:47:42+0000",
+ "generated_at": "2026-11-29T01:24:07+0000",
  "current_count": 790,
  "previous_count": 790,
  "added": {
@@ -11,97 +11,12 @@
   "items": []
  },
  "modified": {
-  "count": 12,
-  "items": [
-   {
-    "tariff_id": "CTCC-24HE101837",
-    "name": "5G融合129元套餐",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-24HE101838",
-    "name": "5G融合169元套餐",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-24HE101839",
-    "name": "5G融合199元套餐",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-24HE101840",
-    "name": "5G融合239元套餐",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-24HE101841",
-    "name": "5G融合299元套餐",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-24HE101842",
-    "name": "5G融合599元套餐",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-24HE101875",
-    "name": "星卡39元（2022版）",
-    "category": "套餐",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CTCC-24HE101876",
-    "name": "星卡流量版（59元）",
-    "category": "套餐",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CTCC-24HE101896",
-    "name": "天翼智铃基础版",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-24HE102048",
-    "name": "eSIM一号双终端服务副卡功能费0折 （主副卡套餐客户专用）",
-    "category": "营销活动",
-    "fields": [
-     "eligibility",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CTCC-24HE102100",
-    "name": "一号双终端功能费减免",
-    "category": "营销活动",
-    "fields": [
-     "eligibility",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CTCC-26HE100126",
-    "name": "客户回馈-宽带补贴20元（12个月）",
-    "category": "营销活动",
-    "fields": [
-     "eligibility"
-    ]
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 778
+  "count": 790
  },
- "has_change": true,
- "status": "CHANGED"
+ "has_change": false,
+ "status": "NO_CHANGE"
 }

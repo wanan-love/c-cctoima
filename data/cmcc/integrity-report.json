@@ -1,9 +1,9 @@
 {
  "operator": "cmcc",
- "generated_at": "2026-11-28T02:45:40+0000",
+ "generated_at": "2026-11-29T01:22:04+0000",
  "overall": "PASS",
  "item_count": 2445,
- "previous_count": 2439,
+ "previous_count": 2445,
  "checks": [
   {
    "check": "province_hebei",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 2439 条 → 本次 2445 条（下降 -6 条 / -0%）"
+   "detail": "上次 2445 条 → 本次 2445 条（下降 0 条 / 0%）"
   }
  ],
  "category_results": [
