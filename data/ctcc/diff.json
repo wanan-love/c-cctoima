@@ -1,22 +1,318 @@
 {
- "generated_at": "2026-11-30T02:14:10+0000",
- "current_count": 790,
+ "generated_at": "2026-12-01T09:43:02+0000",
+ "current_count": 731,
  "previous_count": 790,
  "added": {
   "count": 0,
   "items": []
  },
  "removed": {
-  "count": 0,
-  "items": []
+  "count": 59,
+  "items": [
+   {
+    "tariff_id": "CTCC-24HE100040",
+    "name": "包月语音包201804 100元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE100042",
+    "name": "包月语音包201804 10元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE100044",
+    "name": "包月语音包201804 150元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE100046",
+    "name": "包月语音包201804 20元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE100048",
+    "name": "包月语音包201804 30元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE100050",
+    "name": "包月语音包201804 50元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE101868",
+    "name": "外籍15天卡（125元）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CTCC-24HE101869",
+    "name": "外籍30天卡（195元）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CTCC-24HE101870",
+    "name": "外籍7天卡（85元）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CTCC-24HE102184",
+    "name": "AI产品体验",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CTCC-24HE102187",
+    "name": "AI守护（天翼看家版）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102197",
+    "name": "畅享（十全十美）20元副卡功能费",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102219",
+    "name": "画面异常巡检（天翼看家版）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102234",
+    "name": "区域入侵（天翼看家版）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102262",
+    "name": "时光缩影8小时版（天翼看家版）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102263",
+    "name": "时光缩影全天版（天翼看家版）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102324",
+    "name": "纯积分兑100分钟包月语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102325",
+    "name": "纯积分兑200分钟包月语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102326",
+    "name": "纯积分兑50分钟包月语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102327",
+    "name": "纯积分兑600分钟包月语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102328",
+    "name": "纯积分兑换100条短信",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102329",
+    "name": "纯积分兑换10GB流量包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102330",
+    "name": "纯积分兑换10G流量加餐包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102331",
+    "name": "纯积分兑换200条短信",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102332",
+    "name": "纯积分兑换20GB流量包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102333",
+    "name": "纯积分兑换350分钟包月语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102334",
+    "name": "纯积分兑换400条短信",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102335",
+    "name": "纯积分兑换5GB流量包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102337",
+    "name": "纯积分兑换5天30GB暖心包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102338",
+    "name": "纯积分兑换6G流量加餐包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102342",
+    "name": "纯积分兑换天翼云盘黄金会员-促销-价值5元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102343",
+    "name": "纯积分兑换翼支付权益半年包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102344",
+    "name": "纯积分兑换翼支付权益季包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102345",
+    "name": "积分兑换100分钟包月语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102346",
+    "name": "积分兑换10GB流量包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102350",
+    "name": "积分兑换全屋WiFi上门调测服务",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102351",
+    "name": "积分兑换视频彩铃半年包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102354",
+    "name": "积分兑换双频万兆光猫一体机",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102359",
+    "name": "积分兑换翼支付权益季包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102360",
+    "name": "来电名片10元（纯积分兑换202107）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102361",
+    "name": "来电名片10元（积分兑换202101）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102362",
+    "name": "全屋WiFi上门调测服务（积分专用）-价值50元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102363",
+    "name": "全屋WiFi应用服务（积分专用）-价值20元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102364",
+    "name": "全屋WiFi终端设备-1台（积分专用）-229元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102365",
+    "name": "天翼看家上门调测服务（积分专用）价值70元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102445",
+    "name": "积分兑换200分钟包月语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102446",
+    "name": "积分兑换20GB流量包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102448",
+    "name": "积分兑换350分钟包月语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102450",
+    "name": "积分兑换5GB流量包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102451",
+    "name": "积分兑换5天20GB暖心包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102452",
+    "name": "积分兑换5天30GB暖心包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102453",
+    "name": "积分兑换600分钟包月语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102456",
+    "name": "积分兑换FTTR调测费",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-25HE100158",
+    "name": "积分兑换FTTR199调测包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-25HE100159",
+    "name": "积分兑换FTTR299调测包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-25HE100390",
+    "name": "积分到期提醒标识包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-26HE100219",
+    "name": "网龄回馈流量包（高星级专享）1积分-2GB",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-26HE100220",
+    "name": "网龄回馈流量包（高星级专享）1积分-3GB",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-26HE100235",
+    "name": "促销-电视会员包年（169元）",
+    "category": "加装包"
+   }
+  ]
  },
  "modified": {
   "count": 0,
   "items": []
  },
  "unchanged": {
-  "count": 790
+  "count": 731
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }

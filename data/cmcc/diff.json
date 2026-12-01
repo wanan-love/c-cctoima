@@ -1,22 +1,136 @@
 {
- "generated_at": "2026-11-30T02:14:09+0000",
- "current_count": 2445,
+ "generated_at": "2026-12-01T09:43:01+0000",
+ "current_count": 2442,
  "previous_count": 2445,
  "added": {
-  "count": 0,
-  "items": []
+  "count": 3,
+  "items": [
+   {
+    "tariff_id": "CMCC-25HE202883",
+    "name": "承德家庭财产保障服务40元档次-2年版",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE202884",
+    "name": "承德家庭财产保障服务20元档次-2年版",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE202885",
+    "name": "承德家庭财产保障服务20元档次-3年版",
+    "category": "加装包"
+   }
+  ]
  },
  "removed": {
-  "count": 0,
-  "items": []
+  "count": 6,
+  "items": [
+   {
+    "tariff_id": "CMCC-25HE203033",
+    "name": "存费升舱得医保权益活动400元档",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE203034",
+    "name": "存费升舱得医保权益活动200元档",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE203063",
+    "name": "家庭学习权益年包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE203064",
+    "name": "0元2G流量月包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE203065",
+    "name": "便捷生活移动权益年包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200303",
+    "name": "40元返费优惠2026版（36个月）",
+    "category": "营销活动"
+   }
+  ]
  },
  "modified": {
-  "count": 0,
-  "items": []
+  "count": 8,
+  "items": [
+   {
+    "tariff_id": "CMCC-26HE200138",
+    "name": "39元套餐打折到29元优惠2026版（36个月）",
+    "category": "营销活动",
+    "fields": [
+     "price",
+     "eligibility"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200180",
+    "name": "分期合约-冀享专属",
+    "category": "营销活动",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE200741",
+    "name": "石家庄1元110GB流量回馈包",
+    "category": "加装包",
+    "fields": [
+     "validity",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200746",
+    "name": "石家庄1元600分钟语音回馈包",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200747",
+    "name": "石家庄1元450分钟语音回馈包",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200750",
+    "name": "石家庄1元300分钟语音回馈包",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200751",
+    "name": "石家庄1元60GB流量回馈包",
+    "category": "加装包",
+    "fields": [
+     "validity",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200752",
+    "name": "石家庄1元140GB流量回馈包",
+    "category": "加装包",
+    "fields": [
+     "validity",
+     "description"
+    ]
+   }
+  ]
  },
  "unchanged": {
-  "count": 2445
+  "count": 2431
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }

@@ -1,8 +1,8 @@
 {
  "operator": "cmcc",
- "generated_at": "2026-11-30T02:12:03+0000",
+ "generated_at": "2026-12-01T09:40:56+0000",
  "overall": "PASS",
- "item_count": 2445,
+ "item_count": 2442,
  "previous_count": 2445,
  "checks": [
   {
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "2445 条；name 覆盖 2445/2445，details 覆盖 2445/2445（阈值 0.95）"
+   "detail": "2442 条；name 覆盖 2442/2442，details 覆盖 2442/2442（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 2445 条 → 本次 2445 条（下降 0 条 / 0%）"
+   "detail": "上次 2445 条 → 本次 2442 条（下降 3 条 / 0%）"
   }
  ],
  "category_results": [
@@ -58,14 +58,14 @@
    "label": "加装包",
    "items": 745,
    "beans": 725,
-   "total": 744,
+   "total": 741,
    "note": ""
   },
   {
    "label": "营销活动",
-   "items": 1172,
-   "beans": 1172,
-   "total": 1172,
+   "items": 1169,
+   "beans": 1169,
+   "total": 1169,
    "note": ""
   },
   {
