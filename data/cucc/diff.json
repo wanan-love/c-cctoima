@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:43:01+0000",
+ "generated_at": "2026-12-02T16:39:38+0000",
  "current_count": 1746,
  "previous_count": 1746,
  "added": {
@@ -11,122 +11,12 @@
   "items": []
  },
  "modified": {
-  "count": 17,
-  "items": [
-   {
-    "tariff_id": "CUCC-26HE300056",
-    "name": "联通智家5G云智套餐99套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300057",
-    "name": "联通智家5G云智套餐129套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300058",
-    "name": "联通智家5G云智套餐169套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300059",
-    "name": "联通智家5G云智套餐199套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300060",
-    "name": "联通智家5G云智套餐239套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300061",
-    "name": "联通智家5G云智套餐299套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300062",
-    "name": "联通智家5G终端套餐99套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300063",
-    "name": "联通智家5G终端套餐129套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300064",
-    "name": "联通智家5G终端套餐169套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300065",
-    "name": "联通智家5G终端套餐199套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300066",
-    "name": "联通智家5G终端套餐239套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300067",
-    "name": "联通智家5G终端套餐299套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300089",
-    "name": "联通智家5G云智套餐79套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300090",
-    "name": "联通智家5G终端套餐79套内5G主卡2.0版（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300364",
-    "name": "智家通通调测费300元一次性（河北）",
-    "category": "加装包",
-    "fields": [
-     "validity"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300365",
-    "name": "联通看家AI双摄调测费190元一次性（河北）",
-    "category": "加装包",
-    "fields": [
-     "validity"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300437",
-    "name": "畅越优选9.9元权益超市汽水音乐会员体验包1个月(河北)-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 1729
+  "count": 1746
  },
- "has_change": true,
- "status": "CHANGED"
+ "has_change": false,
+ "status": "NO_CHANGE"
 }

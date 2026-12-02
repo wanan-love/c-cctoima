@@ -1,9 +1,9 @@
 {
  "operator": "ctcc",
- "generated_at": "2026-12-01T09:09:55+0000",
+ "generated_at": "2026-12-02T15:53:21+0000",
  "overall": "PASS",
  "item_count": 731,
- "previous_count": 790,
+ "previous_count": 731,
  "checks": [
   {
    "check": "province_hebei",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 790 条 → 本次 731 条（下降 59 条 / 7%）"
+   "detail": "上次 731 条 → 本次 731 条（下降 0 条 / 0%）"
   }
  ],
  "category_results": [
@@ -55,14 +55,14 @@
   },
   {
    "category": "加装包",
-   "expected": 447,
-   "collected": 447,
+   "expected": 449,
+   "collected": 449,
    "error": ""
   },
   {
    "category": "营销活动",
-   "expected": 215,
-   "collected": 215,
+   "expected": 213,
+   "collected": 213,
    "error": ""
   },
   {

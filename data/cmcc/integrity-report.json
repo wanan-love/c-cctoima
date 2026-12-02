@@ -1,9 +1,9 @@
 {
  "operator": "cmcc",
- "generated_at": "2026-12-01T09:40:56+0000",
+ "generated_at": "2026-12-02T16:37:29+0000",
  "overall": "PASS",
- "item_count": 2442,
- "previous_count": 2445,
+ "item_count": 2439,
+ "previous_count": 2442,
  "checks": [
   {
    "check": "province_hebei",
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "2442 条；name 覆盖 2442/2442，details 覆盖 2442/2442（阈值 0.95）"
+   "detail": "2439 条；name 覆盖 2439/2439，details 覆盖 2439/2439（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,29 +43,29 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 2445 条 → 本次 2442 条（下降 3 条 / 0%）"
+   "detail": "上次 2442 条 → 本次 2439 条（下降 3 条 / 0%）"
   }
  ],
  "category_results": [
   {
    "label": "套餐",
-   "items": 439,
-   "beans": 420,
-   "total": 439,
+   "items": 444,
+   "beans": 425,
+   "total": 441,
    "note": ""
   },
   {
    "label": "加装包",
-   "items": 745,
-   "beans": 725,
-   "total": 741,
+   "items": 741,
+   "beans": 730,
+   "total": 740,
    "note": ""
   },
   {
    "label": "营销活动",
-   "items": 1169,
-   "beans": 1169,
-   "total": 1169,
+   "items": 1165,
+   "beans": 1165,
+   "total": 1165,
    "note": ""
   },
   {
