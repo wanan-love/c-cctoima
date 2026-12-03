@@ -1,8 +1,8 @@
 {
  "operator": "cbn",
- "generated_at": "2026-12-02T15:52:31+0000",
+ "generated_at": "2026-12-03T20:22:11+0000",
  "overall": "PASS",
- "item_count": 139,
+ "item_count": 140,
  "previous_count": 139,
  "checks": [
   {
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "139 条；name 覆盖 139/139，details 覆盖 139/139（阈值 0.95）"
+   "detail": "140 条；name 覆盖 140/140，details 覆盖 140/140（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 139 条 → 本次 139 条（下降 0 条 / 0%）"
+   "detail": "上次 139 条 → 本次 140 条（下降 -1 条 / -1%）"
   }
  ],
  "category_results": [
@@ -85,8 +85,8 @@
   {
    "category": "加装包",
    "subcategory": "流量包",
-   "expected": 1,
-   "collected": 1,
+   "expected": 2,
+   "collected": 2,
    "error": ""
   },
   {

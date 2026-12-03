@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:39:38+0000",
+ "generated_at": "2026-12-03T20:54:11+0000",
  "current_count": 1746,
  "previous_count": 1746,
  "added": {
@@ -11,12 +11,38 @@
   "items": []
  },
  "modified": {
-  "count": 0,
-  "items": []
+  "count": 3,
+  "items": [
+   {
+    "tariff_id": "CUCC-25HE300873",
+    "name": "5G加油包19元5GB（次月生效）",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CUCC-26HE300227",
+    "name": "企业魔方-摄像头（河北）",
+    "category": "加装包",
+    "fields": [
+     "name",
+     "validity",
+     "eligibility",
+     "description",
+     "category",
+     "subcategory"
+    ]
+   },
+   {
+    "tariff_id": "CUCC-26HE300259",
+    "name": "10元生活权益包36个月(河北)-立即生效",
+    "category": "加装包",
+    "fields": []
+   }
+  ]
  },
  "unchanged": {
-  "count": 1746
+  "count": 1743
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }

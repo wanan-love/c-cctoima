@@ -1,10 +1,16 @@
 {
- "generated_at": "2026-12-02T16:39:38+0000",
- "current_count": 139,
+ "generated_at": "2026-12-03T20:54:11+0000",
+ "current_count": 140,
  "previous_count": 139,
  "added": {
-  "count": 0,
-  "items": []
+  "count": 1,
+  "items": [
+   {
+    "tariff_id": "CBN-26HE500026",
+    "name": "存量用户回馈50GB流量包（12个月）",
+    "category": "加装包"
+   }
+  ]
  },
  "removed": {
   "count": 0,
@@ -17,6 +23,6 @@
  "unchanged": {
   "count": 139
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }
