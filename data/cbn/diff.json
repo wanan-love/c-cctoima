@@ -1,13 +1,33 @@
 {
- "generated_at": "2026-12-03T20:54:11+0000",
- "current_count": 140,
- "previous_count": 139,
+ "generated_at": "2026-12-05T02:41:36+0000",
+ "current_count": 145,
+ "previous_count": 140,
  "added": {
-  "count": 1,
+  "count": 5,
   "items": [
    {
-    "tariff_id": "CBN-26HE500026",
-    "name": "存量用户回馈50GB流量包（12个月）",
+    "tariff_id": "CBN-26HE500027",
+    "name": "26版高校校园月29元套餐",
+    "category": "特殊群体套餐"
+   },
+   {
+    "tariff_id": "CBN-26HE500028",
+    "name": "广电家宽·悦享版-宽带100M包月",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CBN-26HE500029",
+    "name": "广电家宽·畅享版-宽带500M包月",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CBN-26HE500030",
+    "name": "广电家宽·尊享版-宽带1000M包月",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CBN-26HE500031",
+    "name": "宽带提速包500M+-体化电视",
     "category": "加装包"
    }
   ]
@@ -17,11 +37,24 @@
   "items": []
  },
  "modified": {
-  "count": 0,
-  "items": []
+  "count": 2,
+  "items": [
+   {
+    "tariff_id": "CBN-24HE500112",
+    "name": "慧学卡套餐",
+    "category": "套餐",
+    "fields": []
+   },
+   {
+    "tariff_id": "CBN-24HE500113",
+    "name": "慧学卡套餐",
+    "category": "套餐",
+    "fields": []
+   }
+  ]
  },
  "unchanged": {
-  "count": 139
+  "count": 138
  },
  "has_change": true,
  "status": "CHANGED"

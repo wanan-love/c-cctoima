@@ -1,8 +1,8 @@
 {
  "operator": "cmcc",
- "generated_at": "2026-12-03T20:51:50+0000",
+ "generated_at": "2026-12-05T02:39:36+0000",
  "overall": "PASS",
- "item_count": 2439,
+ "item_count": 2435,
  "previous_count": 2439,
  "checks": [
   {
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "2439 条；name 覆盖 2439/2439，details 覆盖 2439/2439（阈值 0.95）"
+   "detail": "2435 条；name 覆盖 2435/2435，details 覆盖 2435/2435（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,29 +43,29 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 2439 条 → 本次 2439 条（下降 0 条 / 0%）"
+   "detail": "上次 2439 条 → 本次 2435 条（下降 4 条 / 0%）"
   }
  ],
  "category_results": [
   {
    "label": "套餐",
-   "items": 444,
-   "beans": 425,
-   "total": 441,
+   "items": 439,
+   "beans": 420,
+   "total": 436,
    "note": ""
   },
   {
    "label": "加装包",
-   "items": 741,
-   "beans": 730,
-   "total": 740,
+   "items": 746,
+   "beans": 735,
+   "total": 742,
    "note": ""
   },
   {
    "label": "营销活动",
-   "items": 1165,
-   "beans": 1165,
-   "total": 1165,
+   "items": 1160,
+   "beans": 1160,
+   "total": 1160,
    "note": ""
   },
   {
@@ -77,9 +77,9 @@
   },
   {
    "label": "标准资费",
-   "items": 92,
-   "beans": 92,
-   "total": 92,
+   "items": 93,
+   "beans": 93,
+   "total": 93,
    "note": ""
   }
  ],

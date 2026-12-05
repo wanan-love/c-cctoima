@@ -1,59 +1,22 @@
 {
- "generated_at": "2026-12-03T20:54:11+0000",
+ "generated_at": "2026-12-05T02:41:36+0000",
  "current_count": 736,
- "previous_count": 731,
+ "previous_count": 736,
  "added": {
-  "count": 6,
-  "items": [
-   {
-    "tariff_id": "CTCC-26HE100270",
-    "name": "天翼词元加油包9.9元",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CTCC-26HE100271",
-    "name": "天翼词元加油包49元",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CTCC-26HE100272",
-    "name": "天翼词元包9.9元",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CTCC-26HE100273",
-    "name": "天翼词元包29元",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CTCC-26HE100274",
-    "name": "天翼词元包99元",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CTCC-26HE100275",
-    "name": "天翼词元加油包（闲时）9.9元",
-    "category": "加装包"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "removed": {
-  "count": 1,
-  "items": [
-   {
-    "tariff_id": "CTCC-26HE100034",
-    "name": "互联网卡专属30G全国通用流量包",
-    "category": "加装包"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "modified": {
   "count": 0,
   "items": []
  },
  "unchanged": {
-  "count": 730
+  "count": 736
  },
- "has_change": true,
- "status": "CHANGED"
+ "has_change": false,
+ "status": "NO_CHANGE"
 }

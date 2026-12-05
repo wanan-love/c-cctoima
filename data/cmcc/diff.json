@@ -1,307 +1,107 @@
 {
- "generated_at": "2026-12-03T20:54:10+0000",
- "current_count": 2439,
+ "generated_at": "2026-12-05T02:41:36+0000",
+ "current_count": 2435,
  "previous_count": 2439,
  "added": {
-  "count": 1,
+  "count": 6,
   "items": [
    {
-    "tariff_id": "CMCC-25HE202768",
-    "name": "10元返费优惠（24个月）",
-    "category": "营销活动"
+    "tariff_id": "CMCC-25HE200450",
+    "name": "新版老客户升级99尊享60GB流量（36个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE200456",
+    "name": "新版老客户升级79尊享45GB流量（36个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE202864",
+    "name": "新版老客户升级29尊享15GB流量（36个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201200",
+    "name": "爱家光网服务-青春版-30元B档",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201518",
+    "name": "保定数字流量融合季包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201519",
+    "name": "高端慧眼云盒焕新-36个月（划拨版）",
+    "category": "标准资费"
    }
   ]
  },
  "removed": {
-  "count": 1,
+  "count": 10,
   "items": [
    {
-    "tariff_id": "CMCC-26HE201094",
-    "name": "冀享特权数字权益年包（2026）",
+    "tariff_id": "CMCC-25HE200097",
+    "name": "爱家光网单从光猫（预存版）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE200206",
+    "name": "智能组网尊享服务（预存版）-后",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE200207",
+    "name": "智能组网服务（预存版）-前",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE200209",
+    "name": "智能组网服务设备版（预存版）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE200210",
+    "name": "智能组网服务（预存版）-后",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE200211",
+    "name": "智能组网尊享服务（预存版）-前",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE203027",
+    "name": "石家庄数字生活特权半年包",
     "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE203028",
+    "name": "石家庄数字生活特权季包",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE203029",
+    "name": "石家庄数字生活特权年包",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE203208",
+    "name": "2025年石家庄保险流量融合年包",
+    "category": "加装包"
    }
   ]
  },
  "modified": {
-  "count": 36,
+  "count": 12,
   "items": [
    {
-    "tariff_id": "CMCC-25HE203246",
-    "name": "79元套餐打折到64元优惠2026版（36个月）",
-    "category": "营销活动",
+    "tariff_id": "CMCC-25HE200561",
+    "name": "智能组网服务（分月版新）-后",
+    "category": "套餐",
     "fields": [
-     "price",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203249",
-    "name": "99元套餐打折到79元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203253",
-    "name": "79元套餐打折到64元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203254",
-    "name": "99元套餐打折到79元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203272",
-    "name": "59元套餐打折到39元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203273",
-    "name": "499元套餐打折到349元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203274",
-    "name": "239元套餐打折到169元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203275",
-    "name": "299元套餐打折到209元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203276",
-    "name": "399元套餐打折到279元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203277",
-    "name": "499元套餐打折到349元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203278",
-    "name": "99元套餐打折到69元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203279",
-    "name": "999元套餐打折到699元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203280",
-    "name": "169元套餐打折到119元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203282",
-    "name": "399元套餐打折到279元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203283",
-    "name": "299元套餐打折到209元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203284",
-    "name": "59元套餐打折到39元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203285",
-    "name": "239元套餐打折到169元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203286",
-    "name": "799元套餐打折到559元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203287",
-    "name": "99元套餐打折到69元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203289",
-    "name": "599元套餐打折到419元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203290",
-    "name": "999元套餐打折到699元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203291",
-    "name": "79元套餐打折到59元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203293",
-    "name": "129元套餐打折到89元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203294",
-    "name": "199元套餐打折到139元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203296",
-    "name": "129元套餐打折到89元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203297",
-    "name": "599元套餐打折到419元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203298",
-    "name": "169元套餐打折到119元优惠2026版（24个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203299",
-    "name": "79元套餐打折到59元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203300",
-    "name": "799元套餐打折到559元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE203301",
-    "name": "199元套餐打折到139元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE200134",
-    "name": "29元套餐打折到19元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "price",
-     "eligibility"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE200135",
-    "name": "169元套餐打折到129元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE200136",
-    "name": "129元套餐打折到109元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200137",
-    "name": "129元套餐打折到99元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE200139",
-    "name": "59元套餐打折到50元优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": [
+     "validity",
+     "eligibility",
      "description"
     ]
    },
@@ -309,14 +109,98 @@
     "tariff_id": "CMCC-26HE200301",
     "name": "10元返费优惠2026版（36个月）",
     "category": "营销活动",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE200622",
+    "name": "预存50元话费-流量卡专属",
+    "category": "加装包",
     "fields": [
-     "eligibility"
+     "traffic",
+     "voice",
+     "sms",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200623",
+    "name": "预存100元话费-流量卡专属",
+    "category": "加装包",
+    "fields": [
+     "traffic",
+     "voice",
+     "sms",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201040",
+    "name": "爱家光网服务预存版-冀享专属存量",
+    "category": "套餐",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201041",
+    "name": "爱家光网服务划拨版-冀享专属新增",
+    "category": "套餐",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201042",
+    "name": "爱家光网服务预存版-冀享专属新增",
+    "category": "套餐",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201043",
+    "name": "爱家光网服务划拨版-冀享专属存量",
+    "category": "套餐",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201096",
+    "name": "爱家光网服务-99档及以上-划拨版新增",
+    "category": "套餐",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201097",
+    "name": "爱家光网服务-79档及以上-划拨版存量",
+    "category": "套餐",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201098",
+    "name": "爱家光网服务-99档及以上-预存版新增",
+    "category": "套餐",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201099",
+    "name": "爱家光网服务-79档及以上-预存版存量",
+    "category": "套餐",
+    "fields": [
+     "description"
     ]
    }
   ]
  },
  "unchanged": {
-  "count": 2402
+  "count": 2417
  },
  "has_change": true,
  "status": "CHANGED"

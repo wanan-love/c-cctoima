@@ -1,9 +1,9 @@
 {
  "operator": "cbn",
- "generated_at": "2026-12-03T20:22:11+0000",
+ "generated_at": "2026-12-05T02:11:32+0000",
  "overall": "PASS",
- "item_count": 140,
- "previous_count": 139,
+ "item_count": 145,
+ "previous_count": 140,
  "checks": [
   {
    "check": "province_hebei",
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "140 条；name 覆盖 140/140，details 覆盖 140/140（阈值 0.95）"
+   "detail": "145 条；name 覆盖 145/145，details 覆盖 145/145（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 139 条 → 本次 140 条（下降 -1 条 / -1%）"
+   "detail": "上次 140 条 → 本次 145 条（下降 -5 条 / -4%）"
   }
  ],
  "category_results": [
@@ -64,8 +64,8 @@
   {
    "category": "套餐",
    "subcategory": "宽带",
-   "expected": 11,
-   "collected": 11,
+   "expected": 14,
+   "collected": 14,
    "error": ""
   },
   {
@@ -85,8 +85,8 @@
   {
    "category": "加装包",
    "subcategory": "流量包",
-   "expected": 2,
-   "collected": 2,
+   "expected": 3,
+   "collected": 3,
    "error": ""
   },
   {
@@ -113,8 +113,8 @@
   {
    "category": "特殊群体套餐",
    "subcategory": "5G",
-   "expected": 5,
-   "collected": 5,
+   "expected": 6,
+   "collected": 6,
    "error": ""
   },
   {
