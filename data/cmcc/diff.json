@@ -1,207 +1,22 @@
 {
- "generated_at": "2026-12-05T02:41:36+0000",
+ "generated_at": "2026-12-06T01:49:46+0000",
  "current_count": 2435,
- "previous_count": 2439,
+ "previous_count": 2435,
  "added": {
-  "count": 6,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE200450",
-    "name": "新版老客户升级99尊享60GB流量（36个月）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE200456",
-    "name": "新版老客户升级79尊享45GB流量（36个月）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE202864",
-    "name": "新版老客户升级29尊享15GB流量（36个月）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE201200",
-    "name": "爱家光网服务-青春版-30元B档",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE201518",
-    "name": "保定数字流量融合季包",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE201519",
-    "name": "高端慧眼云盒焕新-36个月（划拨版）",
-    "category": "标准资费"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "removed": {
-  "count": 10,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE200097",
-    "name": "爱家光网单从光猫（预存版）",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-25HE200206",
-    "name": "智能组网尊享服务（预存版）-后",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-25HE200207",
-    "name": "智能组网服务（预存版）-前",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-25HE200209",
-    "name": "智能组网服务设备版（预存版）",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-25HE200210",
-    "name": "智能组网服务（预存版）-后",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-25HE200211",
-    "name": "智能组网尊享服务（预存版）-前",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-25HE203027",
-    "name": "石家庄数字生活特权半年包",
-    "category": "营销活动"
-   },
-   {
-    "tariff_id": "CMCC-25HE203028",
-    "name": "石家庄数字生活特权季包",
-    "category": "营销活动"
-   },
-   {
-    "tariff_id": "CMCC-25HE203029",
-    "name": "石家庄数字生活特权年包",
-    "category": "营销活动"
-   },
-   {
-    "tariff_id": "CMCC-25HE203208",
-    "name": "2025年石家庄保险流量融合年包",
-    "category": "加装包"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "modified": {
-  "count": 12,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE200561",
-    "name": "智能组网服务（分月版新）-后",
-    "category": "套餐",
-    "fields": [
-     "validity",
-     "eligibility",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE200301",
-    "name": "10元返费优惠2026版（36个月）",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200622",
-    "name": "预存50元话费-流量卡专属",
-    "category": "加装包",
-    "fields": [
-     "traffic",
-     "voice",
-     "sms",
-     "category"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE200623",
-    "name": "预存100元话费-流量卡专属",
-    "category": "加装包",
-    "fields": [
-     "traffic",
-     "voice",
-     "sms",
-     "category"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201040",
-    "name": "爱家光网服务预存版-冀享专属存量",
-    "category": "套餐",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201041",
-    "name": "爱家光网服务划拨版-冀享专属新增",
-    "category": "套餐",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201042",
-    "name": "爱家光网服务预存版-冀享专属新增",
-    "category": "套餐",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201043",
-    "name": "爱家光网服务划拨版-冀享专属存量",
-    "category": "套餐",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201096",
-    "name": "爱家光网服务-99档及以上-划拨版新增",
-    "category": "套餐",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201097",
-    "name": "爱家光网服务-79档及以上-划拨版存量",
-    "category": "套餐",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201098",
-    "name": "爱家光网服务-99档及以上-预存版新增",
-    "category": "套餐",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201099",
-    "name": "爱家光网服务-79档及以上-预存版存量",
-    "category": "套餐",
-    "fields": [
-     "description"
-    ]
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 2417
+  "count": 2435
  },
- "has_change": true,
- "status": "CHANGED"
+ "has_change": false,
+ "status": "NO_CHANGE"
 }
