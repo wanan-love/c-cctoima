@@ -1,6 +1,6 @@
 {
  "operator": "cucc",
- "generated_at": "2026-12-07T01:36:56+0000",
+ "generated_at": "2026-12-08T06:41:00+0000",
  "overall": "PASS",
  "item_count": 1746,
  "previous_count": 1746,
@@ -73,8 +73,8 @@
   },
   {
    "category": "加装包>流量包",
-   "expected": 67,
-   "collected": 67,
+   "expected": 66,
+   "collected": 66,
    "error": ""
   },
   {
@@ -91,14 +91,14 @@
   },
   {
    "category": "加装包>权益包",
-   "expected": 41,
-   "collected": 41,
+   "expected": 40,
+   "collected": 40,
    "error": ""
   },
   {
    "category": "加装包>新业务",
-   "expected": 79,
-   "collected": 79,
+   "expected": 80,
+   "collected": 80,
    "error": ""
   },
   {
@@ -157,8 +157,8 @@
   },
   {
    "category": "停售套餐>加装包",
-   "expected": 370,
-   "collected": 370,
+   "expected": 371,
+   "collected": 371,
    "error": ""
   },
   {

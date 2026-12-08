@@ -1,22 +1,228 @@
 {
- "generated_at": "2026-12-07T02:01:40+0000",
- "current_count": 2435,
+ "generated_at": "2026-12-08T07:10:54+0000",
+ "current_count": 2431,
  "previous_count": 2435,
  "added": {
-  "count": 0,
-  "items": []
+  "count": 10,
+  "items": [
+   {
+    "tariff_id": "CMCC-26HE201520",
+    "name": "廊坊保险咪咕流量融合120元年包（预存版）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201521",
+    "name": "廊坊保险咪咕流量融合60元年包（预存版）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201522",
+    "name": "邢台安心看家组网礼包-室外安防球机装维现金版-冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201523",
+    "name": "邢台安心看家组网礼包-WIFI7预存版-冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201524",
+    "name": "邢台智能组网服务（后置2026）-冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201525",
+    "name": "2026邢台移动看家室内安防基础版—冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201526",
+    "name": "沧州29元惠享低消",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201527",
+    "name": "沧州50元惠享低消",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201528",
+    "name": "沧州20元惠享低消",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201529",
+    "name": "沧州39元惠享低消",
+    "category": "营销活动"
+   }
+  ]
  },
  "removed": {
-  "count": 0,
-  "items": []
+  "count": 14,
+  "items": [
+   {
+    "tariff_id": "CMCC-24HE200032",
+    "name": "动感地带芒果卡-79元档",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE201061",
+    "name": "宠物智能定位服务权益包（480元）-预存版",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE202864",
+    "name": "新版老客户升级29尊享15GB流量（36个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200064",
+    "name": "2026移动看家室外安防球机半趸交—冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE200067",
+    "name": "2026移动看家室外安防球机装维版半趸交—冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE200346",
+    "name": "宠保保",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200347",
+    "name": "家保保",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201066",
+    "name": "动感地带芒果卡·流量版-79元档",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201067",
+    "name": "动感地带芒果卡（宽带版）-99元档",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201068",
+    "name": "动感地带芒果卡（宽带版）-79元档",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201069",
+    "name": "动感地带芒果卡（宽带版）-139元档",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201070",
+    "name": "动感地带芒果卡·流量版-59元档",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201215",
+    "name": "医保保（60岁以下）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201216",
+    "name": "医保保（60岁及以上）",
+    "category": "加装包"
+   }
+  ]
  },
  "modified": {
-  "count": 0,
-  "items": []
+  "count": 10,
+  "items": [
+   {
+    "tariff_id": "CMCC-25HE200532",
+    "name": "体验活动专享随心看会员",
+    "category": "营销活动",
+    "fields": [
+     "validity",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200837",
+    "name": "智能组网服务（预存100元话费）-前",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200838",
+    "name": "智能组网服务（预存100元话费）-后",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200839",
+    "name": "智能组网尊享服务（预存100元话费）-前",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200840",
+    "name": "智能组网尊享服务（预存100元话费）-后",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200843",
+    "name": "智能组网服务设备版（预存100元话费）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200904",
+    "name": "衡水中石油10元权益包（12个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200205",
+    "name": "雄安新区咪咕咖啡体验包（12Y）",
+    "category": "加装包",
+    "fields": [
+     "traffic",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200958",
+    "name": "衡水5元返费优惠2026版（24个月）",
+    "category": "营销活动",
+    "fields": [
+     "eligibility"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201131",
+    "name": "智能组网服务预存100元话费（每月返5元）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   }
+  ]
  },
  "unchanged": {
-  "count": 2435
+  "count": 2411
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }
