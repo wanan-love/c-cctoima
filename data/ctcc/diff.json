@@ -1,37 +1,22 @@
 {
- "generated_at": "2026-12-08T07:10:55+0000",
+ "generated_at": "2026-12-09T05:02:58+0000",
  "current_count": 737,
- "previous_count": 736,
+ "previous_count": 737,
  "added": {
-  "count": 1,
-  "items": [
-   {
-    "tariff_id": "CTCC-26HE100276",
-    "name": "天翼词元包49元",
-    "category": "加装包"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "removed": {
   "count": 0,
   "items": []
  },
  "modified": {
-  "count": 1,
-  "items": [
-   {
-    "tariff_id": "CTCC-25HE100207",
-    "name": "手机直连卫星权益包",
-    "category": "加装包",
-    "fields": [
-     "eligibility"
-    ]
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 735
+  "count": 737
  },
- "has_change": true,
- "status": "CHANGED"
+ "has_change": false,
+ "status": "NO_CHANGE"
 }

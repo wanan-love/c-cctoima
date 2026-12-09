@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:10:55+0000",
+ "generated_at": "2026-12-09T05:02:58+0000",
  "current_count": 145,
  "previous_count": 145,
  "added": {
@@ -11,12 +11,95 @@
   "items": []
  },
  "modified": {
-  "count": 0,
-  "items": []
+  "count": 10,
+  "items": [
+   {
+    "tariff_id": "CBN-24HE500008",
+    "name": "双百套餐2.0",
+    "category": "套餐",
+    "fields": [
+     "eligibility"
+    ]
+   },
+   {
+    "tariff_id": "CBN-24HE500051",
+    "name": "慧家69元套餐特惠版（员工套餐）",
+    "category": "套餐",
+    "fields": [
+     "validity",
+     "eligibility"
+    ]
+   },
+   {
+    "tariff_id": "CBN-25HE500032",
+    "name": "中广电197语音套餐",
+    "category": "套餐",
+    "fields": [
+     "validity"
+    ]
+   },
+   {
+    "tariff_id": "CBN-25HE500050",
+    "name": "25版高校校园月28元套餐",
+    "category": "特殊群体套餐",
+    "fields": [
+     "validity"
+    ]
+   },
+   {
+    "tariff_id": "CBN-25HE500051",
+    "name": "25版高校校园月38元套餐",
+    "category": "特殊群体套餐",
+    "fields": [
+     "validity"
+    ]
+   },
+   {
+    "tariff_id": "CBN-25HE500052",
+    "name": "25版高校校园月48元套餐",
+    "category": "特殊群体套餐",
+    "fields": [
+     "validity"
+    ]
+   },
+   {
+    "tariff_id": "CBN-26HE500010",
+    "name": "79元任性选套餐（新）",
+    "category": "套餐",
+    "fields": [
+     "validity"
+    ]
+   },
+   {
+    "tariff_id": "CBN-26HE500020",
+    "name": "广电慧家高校青春卡39元档月套餐（河北）",
+    "category": "套餐",
+    "fields": [
+     "validity"
+    ]
+   },
+   {
+    "tariff_id": "CBN-26HE500021",
+    "name": "广电慧家冀广惠59元档月套餐（河北）",
+    "category": "套餐",
+    "fields": [
+     "validity"
+    ]
+   },
+   {
+    "tariff_id": "CBN-26HE500023",
+    "name": "广电慧家冀广惠59元-促销年包（619元）",
+    "category": "套餐",
+    "fields": [
+     "validity",
+     "description"
+    ]
+   }
+  ]
  },
  "unchanged": {
-  "count": 145
+  "count": 135
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }
