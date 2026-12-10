@@ -1,78 +1,119 @@
 {
- "generated_at": "2026-12-09T05:02:58+0000",
- "current_count": 2428,
- "previous_count": 2431,
+ "generated_at": "2026-12-10T09:10:25+0000",
+ "current_count": 2433,
+ "previous_count": 2428,
  "added": {
-  "count": 0,
-  "items": []
- },
- "removed": {
-  "count": 3,
+  "count": 6,
   "items": [
    {
-    "tariff_id": "CMCC-25HE202415",
-    "name": "0元100分钟-廊坊回馈（2021）",
-    "category": "营销活动"
+    "tariff_id": "CMCC-26HE201530",
+    "name": "60元42GB流量半年包新（180天）",
+    "category": "加装包"
    },
    {
-    "tariff_id": "CMCC-25HE202416",
-    "name": "心级服务3GB流量包（廊坊）",
-    "category": "营销活动"
+    "tariff_id": "CMCC-26HE201531",
+    "name": "120元108GB流量半年包新（180天）",
+    "category": "加装包"
    },
    {
-    "tariff_id": "CMCC-25HE202536",
-    "name": "心级服务2GB流量包（廊坊）",
-    "category": "营销活动"
+    "tariff_id": "CMCC-26HE201532",
+    "name": "30元18GB流量季包新（90天）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201533",
+    "name": "120元120GB流量年包新（365天）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201534",
+    "name": "240元240GB流量年包新（365天）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201535",
+    "name": "60元45GB流量季包新（90天）",
+    "category": "加装包"
+   }
+  ]
+ },
+ "removed": {
+  "count": 1,
+  "items": [
+   {
+    "tariff_id": "CMCC-25HE200456",
+    "name": "新版老客户升级79尊享45GB流量（36个月）",
+    "category": "加装包"
    }
   ]
  },
  "modified": {
-  "count": 6,
+  "count": 9,
   "items": [
    {
-    "tariff_id": "CMCC-26HE200397",
-    "name": "衡水10元宽带月包",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200513",
-    "name": "衡水20元宽带月包",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200677",
-    "name": "衡水千兆提速体验包",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE201167",
-    "name": "衡水校园千兆提速包",
+    "tariff_id": "CMCC-25HE200870",
+    "name": "2GB流量包（专享体验）",
     "category": "营销活动",
     "fields": [
      "description"
     ]
    },
    {
-    "tariff_id": "CMCC-26HE201399",
-    "name": "2026年返乡宽带钜惠活动",
+    "tariff_id": "CMCC-25HE200871",
+    "name": "5GB流量包（专享体验）",
     "category": "营销活动",
     "fields": [
      "description"
     ]
    },
    {
-    "tariff_id": "CMCC-26HE201432",
-    "name": "2026年全球通客户暖冬活动",
+    "tariff_id": "CMCC-25HE203060",
+    "name": "39元乐享流量卡",
+    "category": "套餐",
+    "fields": [
+     "eligibility"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200196",
+    "name": "冀享礼包129元-3年畅享版",
     "category": "营销活动",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE201290",
+    "name": "廊坊30元融合流量7天包",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE201291",
+    "name": "廊坊10元融合流量3天包",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE201292",
+    "name": "廊坊10元融合流量7天包",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE201293",
+    "name": "廊坊20元融合流量7天包",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE201294",
+    "name": "廊坊20元融合流量3天包",
+    "category": "加装包",
     "fields": []
    }
   ]
  },
  "unchanged": {
-  "count": 2422
+  "count": 2418
  },
  "has_change": true,
  "status": "CHANGED"
