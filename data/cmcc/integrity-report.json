@@ -1,14 +1,14 @@
 {
  "operator": "cmcc",
- "generated_at": "2026-12-10T09:08:23+0000",
- "overall": "PASS",
- "item_count": 2433,
- "previous_count": 2428,
+ "generated_at": "2026-12-11T10:30:47+0000",
+ "overall": "FAIL",
+ "item_count": 2335,
+ "previous_count": 2433,
  "checks": [
   {
    "check": "province_hebei",
    "status": "PASS",
-   "detail": "province_ok=True; evidence={\"prov_entry_text\": \"河北省\", \"api_province_codes\": [\"311\"], \"province_field_coverage\": 0.998, \"province_ok\": true}"
+   "detail": "province_ok=True; evidence={\"prov_entry_text\": \"河北省\", \"api_province_codes\": [\"311\"], \"province_field_coverage\": 0.997, \"province_ok\": true}"
   },
   {
    "check": "audience_personal",
@@ -17,8 +17,8 @@
   },
   {
    "check": "categories_covered",
-   "status": "PASS",
-   "detail": "发现 5 个分类，其中有效 5；异常: []"
+   "status": "FAIL",
+   "detail": "发现 5 个分类，其中有效 4；异常: []"
   },
   {
    "check": "official_totals",
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "2433 条；name 覆盖 2433/2433，details 覆盖 2433/2433（阈值 0.95）"
+   "detail": "2335 条；name 覆盖 2335/2335，details 覆盖 2335/2335（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 2428 条 → 本次 2433 条（下降 -5 条 / -0%）"
+   "detail": "上次 2433 条 → 本次 2335 条（下降 98 条 / 4%）"
   }
  ],
  "category_results": [
@@ -56,9 +56,9 @@
   },
   {
    "label": "加装包",
-   "items": 756,
-   "beans": 745,
-   "total": 754,
+   "items": 751,
+   "beans": 740,
+   "total": 747,
    "note": ""
   },
   {
@@ -77,9 +77,9 @@
   },
   {
    "label": "标准资费",
-   "items": 93,
-   "beans": 93,
-   "total": 93,
+   "items": 0,
+   "beans": 0,
+   "total": 0,
    "note": ""
   }
  ],
@@ -101,5 +101,7 @@
    "标准资费"
   ]
  },
- "failure_reasons": []
+ "failure_reasons": [
+  "categories_covered: 发现 5 个分类，其中有效 4；异常: []"
+ ]
 }

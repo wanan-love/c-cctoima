@@ -1,10 +1,41 @@
 {
- "generated_at": "2026-12-10T09:10:25+0000",
- "current_count": 737,
+ "generated_at": "2026-12-11T10:33:02+0000",
+ "current_count": 743,
  "previous_count": 737,
  "added": {
-  "count": 0,
-  "items": []
+  "count": 6,
+  "items": [
+   {
+    "tariff_id": "CTCC-24HE100040",
+    "name": "包月语音包201804 100元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE100042",
+    "name": "包月语音包201804 10元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE100044",
+    "name": "包月语音包201804 150元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE100046",
+    "name": "包月语音包201804 20元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE100048",
+    "name": "包月语音包201804 30元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE100050",
+    "name": "包月语音包201804 50元",
+    "category": "加装包"
+   }
+  ]
  },
  "removed": {
   "count": 0,
@@ -17,6 +48,6 @@
  "unchanged": {
   "count": 737
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }
