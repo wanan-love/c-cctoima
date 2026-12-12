@@ -31,7 +31,7 @@
      "count": 196
     }
    },
-   "last_sync": "2026-12-11T10:33:22+0000",
+   "last_sync": "2026-12-12T11:03:45+0000",
    "categories": {
     "停售套餐": {
      "note_id": "7501831517242717",
@@ -52,10 +52,10 @@
     "套餐": {
      "note_id": "7501831815038719",
      "title": "河北联通_套餐（实时更新）",
-     "hash": "a53524db509a1e27a253c5df5de0e70137396fe78e9322961b3d971f8ffdaf83",
-     "count": 185,
-     "updates": 26,
-     "last_sync": "2026-12-01T09:43:34+0000"
+     "hash": "24a75234fadfaceed60af355eb277e72e61db83af4e9cfa6dbe2a80df6d22db1",
+     "count": 191,
+     "updates": 27,
+     "last_sync": "2026-12-12T11:03:44+0000"
     },
     "营销活动": {
      "note_id": "7501831970230963",
@@ -172,31 +172,31 @@
      "count": 3
     }
    },
-   "last_sync": "2026-12-10T09:10:45+0000",
+   "last_sync": "2026-12-12T11:03:39+0000",
    "categories": {
     "加装包": {
      "note_id": "7501831001343974",
      "title": "河北移动_加装包（实时更新）",
-     "hash": "3a4eb479d22dc8c4ace0ca81d52cb20030b4a2845da84f90db216f92b21eebd1",
-     "count": 755,
-     "updates": 41,
-     "last_sync": "2026-12-10T09:10:32+0000"
+     "hash": "cf0b51943caa0c673e5100407f21679a3bef9e0ef64c7836b5e7bf573082879b",
+     "count": 760,
+     "updates": 42,
+     "last_sync": "2026-12-12T11:03:21+0000"
     },
     "套餐": {
      "note_id": "7501831081038951",
      "title": "河北移动_套餐（实时更新）",
-     "hash": "a9cde23a4014911d614ff6fd237734fa58b124882bf16493a2c0996b1bc99d33",
-     "count": 434,
-     "updates": 42,
-     "last_sync": "2026-12-10T09:10:37+0000"
+     "hash": "ca8ecd89e67fbe6599b35f9ec6834caa4423e70b281cd4b55f3edb2cb6617ddc",
+     "count": 444,
+     "updates": 43,
+     "last_sync": "2026-12-12T11:03:26+0000"
     },
     "标准资费": {
      "note_id": "7501831135562993",
      "title": "河北移动_标准资费（实时更新）",
-     "hash": "c395e2883a4b67fefcc7dfa417fc11fd1fe7e6feb74ba450db1186e07893686b",
-     "count": 93,
-     "updates": 9,
-     "last_sync": "2026-12-05T02:41:52+0000"
+     "hash": "364316f390ac9c89f4fa238ca09aadac6a8ca3238dd82829dcac84c8918180d7",
+     "count": 94,
+     "updates": 10,
+     "last_sync": "2026-12-12T11:03:30+0000"
     },
     "港澳台/国际资费": {
      "note_id": "7501831190093029",
@@ -209,10 +209,10 @@
     "营销活动": {
      "note_id": "7501831311722008",
      "title": "河北移动_营销活动（实时更新）",
-     "hash": "6ac73994e408a90c189322c6a619414a986d8d5debd3efe5d7c2db21b03f0117",
-     "count": 1148,
-     "updates": 51,
-     "last_sync": "2026-12-10T09:10:44+0000"
+     "hash": "fbdfa7697c3bca8f2fb9fa24cf558ee18824567e7eca3886746976b15bec219c",
+     "count": 1132,
+     "updates": 52,
+     "last_sync": "2026-12-12T11:03:38+0000"
     }
    }
   },

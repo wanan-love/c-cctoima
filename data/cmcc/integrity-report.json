@@ -1,14 +1,14 @@
 {
  "operator": "cmcc",
- "generated_at": "2026-12-11T10:30:47+0000",
- "overall": "FAIL",
- "item_count": 2335,
+ "generated_at": "2026-12-12T11:00:59+0000",
+ "overall": "PASS",
+ "item_count": 2433,
  "previous_count": 2433,
  "checks": [
   {
    "check": "province_hebei",
    "status": "PASS",
-   "detail": "province_ok=True; evidence={\"prov_entry_text\": \"河北省\", \"api_province_codes\": [\"311\"], \"province_field_coverage\": 0.997, \"province_ok\": true}"
+   "detail": "province_ok=True; evidence={\"prov_entry_text\": \"河北省\", \"api_province_codes\": [\"311\"], \"province_field_coverage\": 0.998, \"province_ok\": true}"
   },
   {
    "check": "audience_personal",
@@ -17,8 +17,8 @@
   },
   {
    "check": "categories_covered",
-   "status": "FAIL",
-   "detail": "发现 5 个分类，其中有效 4；异常: []"
+   "status": "PASS",
+   "detail": "发现 5 个分类，其中有效 5；异常: []"
   },
   {
    "check": "official_totals",
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "2335 条；name 覆盖 2335/2335，details 覆盖 2335/2335（阈值 0.95）"
+   "detail": "2433 条；name 覆盖 2433/2433，details 覆盖 2433/2433（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,29 +43,29 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 2433 条 → 本次 2335 条（下降 98 条 / 4%）"
+   "detail": "上次 2433 条 → 本次 2433 条（下降 0 条 / 0%）"
   }
  ],
  "category_results": [
   {
    "label": "套餐",
-   "items": 434,
-   "beans": 415,
-   "total": 434,
+   "items": 444,
+   "beans": 425,
+   "total": 440,
    "note": ""
   },
   {
    "label": "加装包",
-   "items": 751,
-   "beans": 740,
-   "total": 747,
+   "items": 761,
+   "beans": 750,
+   "total": 758,
    "note": ""
   },
   {
    "label": "营销活动",
-   "items": 1153,
-   "beans": 1153,
-   "total": 1153,
+   "items": 1137,
+   "beans": 1137,
+   "total": 1137,
    "note": ""
   },
   {
@@ -77,9 +77,9 @@
   },
   {
    "label": "标准资费",
-   "items": 0,
-   "beans": 0,
-   "total": 0,
+   "items": 94,
+   "beans": 94,
+   "total": 94,
    "note": ""
   }
  ],
@@ -101,7 +101,5 @@
    "标准资费"
   ]
  },
- "failure_reasons": [
-  "categories_covered: 发现 5 个分类，其中有效 4；异常: []"
- ]
+ "failure_reasons": []
 }
