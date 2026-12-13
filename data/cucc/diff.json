@@ -1,41 +1,10 @@
 {
- "generated_at": "2026-12-12T11:03:13+0000",
+ "generated_at": "2026-12-13T09:14:29+0000",
  "current_count": 1752,
- "previous_count": 1746,
+ "previous_count": 1752,
  "added": {
-  "count": 6,
-  "items": [
-   {
-    "tariff_id": "CUCC-26HE300453",
-    "name": "河北0元月租固话本地套餐（河北）",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CUCC-26HE300454",
-    "name": "河北固话县城及农村电话-15元/月",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CUCC-26HE300455",
-    "name": "河北固话省辖市（除石家庄外本地网市区）-18元/月",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CUCC-26HE300456",
-    "name": "河北固话省会城市（石家庄市区）-20元/月",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CUCC-26HE300457",
-    "name": "联通智家融合套餐-套内固话",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CUCC-26HE300458",
-    "name": "智家通通畅享版-视频通话（首月全量全价）",
-    "category": "套餐"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "removed": {
   "count": 0,
@@ -46,8 +15,8 @@
   "items": []
  },
  "unchanged": {
-  "count": 1746
+  "count": 1752
  },
- "has_change": true,
- "status": "CHANGED"
+ "has_change": false,
+ "status": "NO_CHANGE"
 }
