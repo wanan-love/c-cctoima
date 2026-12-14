@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:14:29+0000",
+ "generated_at": "2026-12-14T09:36:06+0000",
  "current_count": 2433,
  "previous_count": 2433,
  "added": {
@@ -11,12 +11,76 @@
   "items": []
  },
  "modified": {
-  "count": 0,
-  "items": []
+  "count": 7,
+  "items": [
+   {
+    "tariff_id": "CMCC-25HE201017",
+    "name": "爱家TV少儿VIP-6个月",
+    "category": "标准资费",
+    "fields": [
+     "price",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201019",
+    "name": "爱家TV影视VIP-6个月",
+    "category": "标准资费",
+    "fields": [
+     "price",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201352",
+    "name": "IPTV体育VIP-12个月",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201353",
+    "name": "IPTV娱乐VIP-12个月",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201355",
+    "name": "IPTV教育VIP-12个月",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201356",
+    "name": "IPTV少儿VIP-12个月",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201357",
+    "name": "IPTV影视VIP-12个月",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "description"
+    ]
+   }
+  ]
  },
  "unchanged": {
-  "count": 2433
+  "count": 2426
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }
