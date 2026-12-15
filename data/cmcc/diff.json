@@ -1,18 +1,559 @@
 {
- "generated_at": "2026-12-14T09:36:06+0000",
- "current_count": 2433,
+ "generated_at": "2026-12-15T15:33:58+0000",
+ "current_count": 2447,
  "previous_count": 2433,
  "added": {
-  "count": 0,
-  "items": []
+  "count": 18,
+  "items": [
+   {
+    "tariff_id": "CMCC-25HE202864",
+    "name": "新版老客户升级29尊享15GB流量（36个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201543",
+    "name": "邢台家财流量融合包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201544",
+    "name": "邢台健康宝流量版（60岁以下）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201545",
+    "name": "邢台数字流量融合季包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201546",
+    "name": "邢台健康宝流量版（60岁及以上）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201547",
+    "name": "邢台健康宝会员版（60岁及以上）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201548",
+    "name": "邢台数字生活融合季包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201549",
+    "name": "邢台家财会员融合包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201550",
+    "name": "邢台健康宝会员版（60岁以下）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201551",
+    "name": "AI云盘白银会员（鼠标）-全额预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201552",
+    "name": "AI云盘白银会员（鼠标）-0预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201553",
+    "name": "AI黄金会员（耳机）-半预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201554",
+    "name": "AI钻石会员（录音卡片）-半预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201555",
+    "name": "AI黄金会员（耳机）-全额预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201556",
+    "name": "AI钻石会员（录音卡片）-全额预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201557",
+    "name": "AI云盘白银会员（鼠标）-半预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201558",
+    "name": "AI黄金会员（耳机）-0预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201559",
+    "name": "AI钻石会员（录音卡片）-0预存",
+    "category": "套餐"
+   }
+  ]
  },
  "removed": {
-  "count": 0,
-  "items": []
+  "count": 4,
+  "items": [
+   {
+    "tariff_id": "CMCC-25HE201061",
+    "name": "宠物智能定位服务权益包（480元）-预存版",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE200063",
+    "name": "2026移动看家室外安防球机装维版—冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE200064",
+    "name": "2026移动看家室外安防球机半趸交—冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE200067",
+    "name": "2026移动看家室外安防球机装维版半趸交—冀享专属",
+    "category": "套餐"
+   }
+  ]
  },
  "modified": {
-  "count": 7,
+  "count": 113,
   "items": [
+   {
+    "tariff_id": "CMCC-25HE200059",
+    "name": "权益金会员20元档分月版（24个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200060",
+    "name": "权益金会员20元档分月版（36个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200061",
+    "name": "权益金会员10元档分月版（24个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200062",
+    "name": "权益金会员20元档分月版（48个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200063",
+    "name": "权益金会员10元档分月版（48个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200064",
+    "name": "权益金会员10元档分月版（36个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200065",
+    "name": "权益金会员30元档分月版（24个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200066",
+    "name": "权益金会员40元档分月版（36个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200067",
+    "name": "权益金会员30元档分月版（48个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200068",
+    "name": "权益金会员30元档分月版（36个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200069",
+    "name": "权益金会员40元档分月版（24个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200070",
+    "name": "权益金会员40元档分月版（48个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200226",
+    "name": "权益金会员360元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200227",
+    "name": "权益金会员1080元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200228",
+    "name": "权益金会员1440元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200229",
+    "name": "权益金会员1920元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200230",
+    "name": "权益金会员480元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200231",
+    "name": "权益金会员240元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200232",
+    "name": "权益金会员960元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200233",
+    "name": "权益金会员720元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200237",
+    "name": "权益金会员60元档分月版（24个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200238",
+    "name": "权益金会员50元档分月版（48个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200239",
+    "name": "权益金会员90元档分月版（48个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200240",
+    "name": "权益金会员80元档分月版（48个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200241",
+    "name": "权益金会员80元档分月版（36个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200242",
+    "name": "权益金会员60元档分月版（48个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200243",
+    "name": "权益金会员50元档分月版（24个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200244",
+    "name": "权益金会员50元档分月版（36个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200245",
+    "name": "权益金会员70元档分月版（24个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200246",
+    "name": "权益金会员100元档分月版（48个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200247",
+    "name": "权益金会员90元档分月版（36个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200248",
+    "name": "权益金会员100元档分月版（24个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200249",
+    "name": "权益金会员80元档分月版（24个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200250",
+    "name": "权益金会员60元档分月版（36个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200251",
+    "name": "权益金会员70元档分月版（48个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200252",
+    "name": "权益金会员100元档分月版（36个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200253",
+    "name": "权益金会员90元档分月版（24个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200265",
+    "name": "权益金会员1200元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200267",
+    "name": "权益金会员1800元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200271",
+    "name": "权益金会员2160元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200272",
+    "name": "权益金会员1680元档预存版",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "validity",
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200294",
+    "name": "权益金会员70元档分月版（36个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200898",
+    "name": "10元中石油加油权益月包",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200899",
+    "name": "10元中石油加油权益合约包（12个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200900",
+    "name": "10元中石油加油权益合约包（24个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200905",
+    "name": "廊坊中石油10元权益合约包（12个月）",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200943",
+    "name": "车主权益大礼包99元档",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE200944",
+    "name": "车主权益大礼包199元档",
+    "category": "加装包",
+    "fields": [
+     "category"
+    ]
+   },
    {
     "tariff_id": "CMCC-25HE201017",
     "name": "爱家TV少儿VIP-6个月",
@@ -32,54 +573,515 @@
     ]
    },
    {
-    "tariff_id": "CMCC-25HE201352",
-    "name": "IPTV体育VIP-12个月",
+    "tariff_id": "CMCC-25HE201271",
+    "name": "IPTV廊坊影视45元季包",
     "category": "加装包",
     "fields": [
-     "price",
+     "traffic",
+     "voice",
+     "sms"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201272",
+    "name": "IPTV少儿-连续包季（特惠45元）",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201273",
+    "name": "IPTV影视-连续包季（特惠45元）",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201274",
+    "name": "IPTV少儿45元特惠包（包季）",
+    "category": "加装包",
+    "fields": [
+     "traffic",
+     "voice",
+     "sms"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201275",
+    "name": "IPTV影视45元特惠包（包季）",
+    "category": "加装包",
+    "fields": [
+     "traffic",
+     "voice",
+     "sms"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201280",
+    "name": "IPTV全家福-首两月优惠",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201294",
+    "name": "IPTV体育VIP-连续包季",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201295",
+    "name": "IPTV娱乐VIP-连续包季",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201297",
+    "name": "IPTV教育VIP-连续包季",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201298",
+    "name": "IPTV少儿VIP-连续包季",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201299",
+    "name": "IPTV影视VIP-连续包季",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201305",
+    "name": "IPTV少儿90元特惠包半年包",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201306",
+    "name": "IPTV影视90元特惠包半年包",
+    "category": "加装包",
+    "fields": [
+     "traffic",
+     "voice",
+     "sms"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201307",
+    "name": "IPTV廊坊影视90元半年包",
+    "category": "加装包",
+    "fields": [
+     "traffic",
+     "voice",
+     "sms"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201308",
+    "name": "IPTV全家福-连续包季（优惠）",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201309",
+    "name": "IPTV全家福-连续包季(特惠)",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201313",
+    "name": "IPTV全家福-连续包季",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201318",
+    "name": "IPTV健康生活VIP-12个月（活动专享）",
+    "category": "加装包",
+    "fields": [
+     "traffic",
+     "voice",
+     "sms"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201342",
+    "name": "IPTV影视热播（包年）",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201344",
+    "name": "爱家TV石家庄星光影视坊专区产品(少儿版)-12个月",
+    "category": "加装包",
+    "fields": [
+     "traffic",
+     "voice",
+     "sms"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201345",
+    "name": "IPTV全家福VIP-连续包季",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201366",
+    "name": "爱家TV石家庄星光影视坊专区产品(标准版)-12个月",
+    "category": "加装包",
+    "fields": [
+     "traffic",
+     "voice",
+     "sms"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201373",
+    "name": "爱家TV石家庄星光影视坊专区产品(家庭版)-12个月",
+    "category": "加装包",
+    "fields": [
+     "traffic",
+     "voice",
+     "sms"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201377",
+    "name": "爱家TV影视VIP-1个月（调测费优惠版）",
+    "category": "营销活动",
+    "fields": [
+     "traffic",
+     "voice",
+     "sms"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200232",
+    "name": "IPTV少儿VIP-3个月",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE200233",
+    "name": "IPTV影视VIP-3个月",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE200495",
+    "name": "权益金会员1440元档预存版-冀享专属",
+    "category": "加装包",
+    "fields": [
      "description"
     ]
    },
    {
-    "tariff_id": "CMCC-25HE201353",
-    "name": "IPTV娱乐VIP-12个月",
+    "tariff_id": "CMCC-26HE200496",
+    "name": "权益礼包960元档预存版3年享-冀享专属",
     "category": "加装包",
     "fields": [
-     "price",
      "description"
     ]
    },
    {
-    "tariff_id": "CMCC-25HE201355",
-    "name": "IPTV教育VIP-12个月",
+    "tariff_id": "CMCC-26HE200497",
+    "name": "权益礼包240元档预存版3年享-冀享专属",
     "category": "加装包",
     "fields": [
-     "price",
      "description"
     ]
    },
    {
-    "tariff_id": "CMCC-25HE201356",
-    "name": "IPTV少儿VIP-12个月",
+    "tariff_id": "CMCC-26HE200498",
+    "name": "权益礼包1080元档预存版3年享-冀享专属",
     "category": "加装包",
     "fields": [
-     "price",
      "description"
     ]
    },
    {
-    "tariff_id": "CMCC-25HE201357",
-    "name": "IPTV影视VIP-12个月",
+    "tariff_id": "CMCC-26HE200499",
+    "name": "权益礼包480元档预存版3年享-冀享专属",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200500",
+    "name": "权益礼包720元档预存版3年享-冀享专属",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200501",
+    "name": "权益金会员720元档预存版-冀享专属",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200503",
+    "name": "权益金会员1800元档预存版-冀享专属",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200504",
+    "name": "权益金会员2160元档预存版-冀享专属",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200506",
+    "name": "权益金会员1080元档预存版-冀享专属",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200507",
+    "name": "权益金会员360元档预存版-冀享专属",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200508",
+    "name": "权益礼包600元档预存版3年享-冀享专属",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200509",
+    "name": "权益礼包360元档预存版3年享-冀享专属",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200510",
+    "name": "权益礼包1200元档预存版3年享-冀享专属",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200547",
+    "name": "廊坊悦享生活金卡会员季包",
     "category": "加装包",
     "fields": [
      "price",
+     "eligibility",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200548",
+    "name": "廊坊悦享生活SVIP会员季包",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "eligibility",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200549",
+    "name": "廊坊悦享生活SVIP会员年包",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "eligibility",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200550",
+    "name": "廊坊悦享生活SVIP会员半年包",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "eligibility",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200551",
+    "name": "廊坊悦享生活普卡会员年包",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "eligibility",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200552",
+    "name": "廊坊悦享生活VIP会员季包",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "eligibility",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200553",
+    "name": "廊坊悦享生活VIP会员年包",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "eligibility",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200554",
+    "name": "廊坊悦享生活金卡会员年包",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "eligibility",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200632",
+    "name": "廊坊净享生活会员包（尊享版）",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200633",
+    "name": "廊坊焕新生活会员包（轻享版）",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200634",
+    "name": "廊坊焕新生活会员包（尊享版）",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200635",
+    "name": "廊坊净享生活会员包（轻享版）",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200803",
+    "name": "10元放心享套餐",
+    "category": "套餐",
+    "fields": [
+     "validity"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200838",
+    "name": "功能副卡电费10元包（12个月）",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE200839",
+    "name": "功能副卡电费10元包12个月-冀享专属",
+    "category": "加装包",
+    "fields": [
      "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200851",
+    "name": "公交通勤副卡权益包（12个月）",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE200852",
+    "name": "公交通勤副卡权益包12个月-冀享专属",
+    "category": "加装包",
+    "fields": [
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200853",
+    "name": "中石油加油副卡权益包（12个月）",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE200854",
+    "name": "中石油加油副卡权益包12个月-冀享专属",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-26HE200876",
+    "name": "59元拥军卡",
+    "category": "套餐",
+    "fields": [
+     "eligibility"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200882",
+    "name": "39元拥军卡",
+    "category": "套餐",
+    "fields": [
+     "eligibility"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200887",
+    "name": "99元拥军卡",
+    "category": "套餐",
+    "fields": [
+     "eligibility"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201204",
+    "name": "10元随心选权益包_39悦享专属",
+    "category": "加装包",
+    "fields": [
+     "validity",
+     "description",
+     "category"
     ]
    }
   ]
  },
  "unchanged": {
-  "count": 2426
+  "count": 2316
  },
  "has_change": true,
  "status": "CHANGED"

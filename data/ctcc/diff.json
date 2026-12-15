@@ -1,64 +1,27 @@
 {
- "generated_at": "2026-12-14T09:36:06+0000",
- "current_count": 743,
+ "generated_at": "2026-12-15T15:33:58+0000",
+ "current_count": 744,
  "previous_count": 743,
  "added": {
-  "count": 0,
-  "items": []
+  "count": 1,
+  "items": [
+   {
+    "tariff_id": "CTCC-26HE100113",
+    "name": "机顶盒终端月付10元（3年）",
+    "category": "加装包"
+   }
+  ]
  },
  "removed": {
   "count": 0,
   "items": []
  },
  "modified": {
-  "count": 6,
-  "items": [
-   {
-    "tariff_id": "CTCC-24HE102419",
-    "name": "4G短彩信包201407 10元-可选包",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-24HE102420",
-    "name": "4G短彩信包201407 20元-可选包",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-24HE102421",
-    "name": "4G短彩信包201407 5元-可选包",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-25HE100035",
-    "name": "【分月转兑】公众-存量-缴1000元回馈-转兑（201808）",
-    "category": "营销活动",
-    "fields": [
-     "eligibility"
-    ]
-   },
-   {
-    "tariff_id": "CTCC-25HE100111",
-    "name": "促销-共享流量包100G",
-    "category": "加装包",
-    "fields": [
-     "eligibility"
-    ]
-   },
-   {
-    "tariff_id": "CTCC-25HE100194",
-    "name": "促销-共享流量包40G",
-    "category": "加装包",
-    "fields": [
-     "eligibility"
-    ]
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 737
+  "count": 743
  },
  "has_change": true,
  "status": "CHANGED"

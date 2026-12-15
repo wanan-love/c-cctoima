@@ -1,6 +1,6 @@
 {
  "operator": "cucc",
- "generated_at": "2026-12-14T08:53:48+0000",
+ "generated_at": "2026-12-15T14:57:12+0000",
  "overall": "PASS",
  "item_count": 1752,
  "previous_count": 1752,
@@ -109,8 +109,8 @@
   },
   {
    "category": "营销活动>促销",
-   "expected": 113,
-   "collected": 113,
+   "expected": 108,
+   "collected": 108,
    "error": ""
   },
   {
@@ -163,8 +163,8 @@
   },
   {
    "category": "停售套餐>营销活动",
-   "expected": 174,
-   "collected": 174,
+   "expected": 179,
+   "collected": 179,
    "error": ""
   },
   {
