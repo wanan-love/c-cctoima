@@ -1,6 +1,6 @@
 {
  "operator": "cucc",
- "generated_at": "2026-12-15T14:57:12+0000",
+ "generated_at": "2026-12-16T09:06:14+0000",
  "overall": "PASS",
  "item_count": 1752,
  "previous_count": 1752,
@@ -55,8 +55,8 @@
   },
   {
    "category": "套餐>宽带",
-   "expected": 33,
-   "collected": 33,
+   "expected": 34,
+   "collected": 34,
    "error": ""
   },
   {
@@ -151,8 +151,8 @@
   },
   {
    "category": "停售套餐>套餐",
-   "expected": 617,
-   "collected": 617,
+   "expected": 616,
+   "collected": 616,
    "error": ""
   },
   {

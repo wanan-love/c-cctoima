@@ -1,16 +1,10 @@
 {
- "generated_at": "2026-12-15T15:33:58+0000",
+ "generated_at": "2026-12-16T09:33:50+0000",
  "current_count": 744,
- "previous_count": 743,
+ "previous_count": 744,
  "added": {
-  "count": 1,
-  "items": [
-   {
-    "tariff_id": "CTCC-26HE100113",
-    "name": "机顶盒终端月付10元（3年）",
-    "category": "加装包"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "removed": {
   "count": 0,
@@ -21,8 +15,8 @@
   "items": []
  },
  "unchanged": {
-  "count": 743
+  "count": 744
  },
- "has_change": true,
- "status": "CHANGED"
+ "has_change": false,
+ "status": "NO_CHANGE"
 }
