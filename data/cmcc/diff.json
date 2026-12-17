@@ -1,14 +1,29 @@
 {
- "generated_at": "2026-12-16T09:33:50+0000",
- "current_count": 2439,
- "previous_count": 2447,
+ "generated_at": "2026-12-17T01:38:28+0000",
+ "current_count": 2424,
+ "previous_count": 2439,
  "added": {
-  "count": 20,
+  "count": 1,
+  "items": [
+   {
+    "tariff_id": "CMCC-25HE200456",
+    "name": "新版老客户升级79尊享45GB流量（36个月）",
+    "category": "加装包"
+   }
+  ]
+ },
+ "removed": {
+  "count": 16,
   "items": [
    {
     "tariff_id": "CMCC-25HE201061",
     "name": "宠物智能定位服务权益包（480元）-预存版",
     "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE202425",
+    "name": "心级服务3GB流量包（石家庄）",
+    "category": "加装包"
    },
    {
     "tariff_id": "CMCC-26HE200061",
@@ -79,210 +94,15 @@
     "tariff_id": "CMCC-26HE200081",
     "name": "爱家光网服务-129档及以上划拨版-专属",
     "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE201560",
-    "name": "健康宝（老年版）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE201561",
-    "name": "家保保（199元）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE201562",
-    "name": "宠保保（240元）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE201563",
-    "name": "健康宝（普通版）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE201564",
-    "name": "0元资费来电管家权益包-智享版",
-    "category": "加装包"
-   }
-  ]
- },
- "removed": {
-  "count": 28,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE200456",
-    "name": "新版老客户升级79尊享45GB流量（36个月）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201271",
-    "name": "IPTV廊坊影视45元季包",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201272",
-    "name": "IPTV少儿-连续包季（特惠45元）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201273",
-    "name": "IPTV影视-连续包季（特惠45元）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201274",
-    "name": "IPTV少儿45元特惠包（包季）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201275",
-    "name": "IPTV影视45元特惠包（包季）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201280",
-    "name": "IPTV全家福-首两月优惠",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201294",
-    "name": "IPTV体育VIP-连续包季",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201295",
-    "name": "IPTV娱乐VIP-连续包季",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201297",
-    "name": "IPTV教育VIP-连续包季",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201298",
-    "name": "IPTV少儿VIP-连续包季",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201299",
-    "name": "IPTV影视VIP-连续包季",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201305",
-    "name": "IPTV少儿90元特惠包半年包",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201306",
-    "name": "IPTV影视90元特惠包半年包",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201307",
-    "name": "IPTV廊坊影视90元半年包",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201308",
-    "name": "IPTV全家福-连续包季（优惠）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201309",
-    "name": "IPTV全家福-连续包季(特惠)",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201313",
-    "name": "IPTV全家福-连续包季",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201318",
-    "name": "IPTV健康生活VIP-12个月（活动专享）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201342",
-    "name": "IPTV影视热播（包年）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201344",
-    "name": "爱家TV石家庄星光影视坊专区产品(少儿版)-12个月",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201345",
-    "name": "IPTV全家福VIP-连续包季",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201366",
-    "name": "爱家TV石家庄星光影视坊专区产品(标准版)-12个月",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201373",
-    "name": "爱家TV石家庄星光影视坊专区产品(家庭版)-12个月",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE201377",
-    "name": "爱家TV影视VIP-1个月（调测费优惠版）",
-    "category": "营销活动"
-   },
-   {
-    "tariff_id": "CMCC-25HE202864",
-    "name": "新版老客户升级29尊享15GB流量（36个月）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE200232",
-    "name": "IPTV少儿VIP-3个月",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE200233",
-    "name": "IPTV影视VIP-3个月",
-    "category": "加装包"
    }
   ]
  },
  "modified": {
-  "count": 3,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE202051",
-    "name": "50G通用流量包（0元1个月）",
-    "category": "加装包",
-    "fields": [
-     "category"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE202059",
-    "name": "500分钟语音包（0元1个月）",
-    "category": "加装包",
-    "fields": [
-     "category"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-25HE202425",
-    "name": "心级服务3GB流量包（石家庄）",
-    "category": "加装包",
-    "fields": [
-     "eligibility"
-    ]
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 2416
+  "count": 2423
  },
  "has_change": true,
  "status": "CHANGED"

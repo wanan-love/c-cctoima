@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:33:50+0000",
+ "generated_at": "2026-12-17T01:38:28+0000",
  "current_count": 1752,
  "previous_count": 1752,
  "added": {
@@ -11,22 +11,12 @@
   "items": []
  },
  "modified": {
-  "count": 1,
-  "items": [
-   {
-    "tariff_id": "CUCC-26HE300100",
-    "name": "唐山师范学院200M宽带（河北）",
-    "category": "套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 1751
+  "count": 1752
  },
- "has_change": true,
- "status": "CHANGED"
+ "has_change": false,
+ "status": "NO_CHANGE"
 }
