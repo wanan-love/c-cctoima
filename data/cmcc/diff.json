@@ -1,108 +1,42 @@
 {
- "generated_at": "2026-12-17T01:38:28+0000",
+ "generated_at": "2026-12-17T23:48:58+0000",
  "current_count": 2424,
- "previous_count": 2439,
+ "previous_count": 2424,
  "added": {
-  "count": 1,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE200456",
-    "name": "新版老客户升级79尊享45GB流量（36个月）",
-    "category": "加装包"
-   }
-  ]
- },
- "removed": {
-  "count": 16,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE201061",
-    "name": "宠物智能定位服务权益包（480元）-预存版",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-25HE202425",
-    "name": "心级服务3GB流量包（石家庄）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE200061",
-    "name": "2026移动看家室外安防球机—冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200062",
-    "name": "2026移动看家室外安防枪机装维版—冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200063",
-    "name": "2026移动看家室外安防球机装维版—冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200064",
-    "name": "2026移动看家室外安防球机半趸交—冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200065",
-    "name": "2026移动看家室内安防装维版—冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200066",
-    "name": "2026移动看家室内安防—冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200067",
-    "name": "2026移动看家室外安防球机装维版半趸交—冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200068",
-    "name": "2026移动看家室外安防枪机—冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200069",
-    "name": "云电脑服务三年（云PAD）-冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200070",
-    "name": "云电脑服务三年（一体机或云笔电）-冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200071",
-    "name": "云电脑服务三年（组合一体机）-冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200077",
-    "name": "智能组网服务（后置2026）-冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200080",
-    "name": "智能组网服务（前置2026）-冀享专属",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE200081",
-    "name": "爱家光网服务-129档及以上划拨版-专属",
-    "category": "套餐"
-   }
-  ]
- },
- "modified": {
   "count": 0,
   "items": []
  },
+ "removed": {
+  "count": 0,
+  "items": []
+ },
+ "modified": {
+  "count": 2,
+  "items": [
+   {
+    "tariff_id": "CMCC-26HE200455",
+    "name": "话费合约客户尊享版（B档-2026）",
+    "category": "营销活动",
+    "fields": [
+     "price",
+     "eligibility",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200456",
+    "name": "话费合约客户尊享版（A档-2026）",
+    "category": "营销活动",
+    "fields": [
+     "price",
+     "eligibility",
+     "description"
+    ]
+   }
+  ]
+ },
  "unchanged": {
-  "count": 2423
+  "count": 2422
  },
  "has_change": true,
  "status": "CHANGED"
