@@ -1,14 +1,14 @@
 {
  "operator": "cmcc",
- "generated_at": "2026-12-17T23:46:51+0000",
- "overall": "PASS",
- "item_count": 2424,
+ "generated_at": "2026-12-18T23:40:26+0000",
+ "overall": "FAIL",
+ "item_count": 1616,
  "previous_count": 2424,
  "checks": [
   {
    "check": "province_hebei",
    "status": "PASS",
-   "detail": "province_ok=True; evidence={\"prov_entry_text\": \"河北省\", \"api_province_codes\": [\"311\"], \"province_field_coverage\": 0.998, \"province_ok\": true}"
+   "detail": "province_ok=True; evidence={\"prov_entry_text\": \"河北省\", \"api_province_codes\": [\"311\"], \"province_field_coverage\": 0.997, \"province_ok\": true}"
   },
   {
    "check": "audience_personal",
@@ -17,8 +17,8 @@
   },
   {
    "check": "categories_covered",
-   "status": "PASS",
-   "detail": "发现 5 个分类，其中有效 5；异常: []"
+   "status": "FAIL",
+   "detail": "发现 5 个分类，其中有效 4；异常: []"
   },
   {
    "check": "official_totals",
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "2424 条；name 覆盖 2424/2424，details 覆盖 2424/2424（阈值 0.95）"
+   "detail": "1616 条；name 覆盖 1616/1616，details 覆盖 1616/1616（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -42,8 +42,8 @@
   },
   {
    "check": "no_abnormal_drop",
-   "status": "PASS",
-   "detail": "上次 2424 条 → 本次 2424 条（下降 0 条 / 0%）"
+   "status": "FAIL",
+   "detail": "上次 2424 条 → 本次 1616 条（下降 808 条 / 33%）"
   }
  ],
  "category_results": [
@@ -56,9 +56,9 @@
   },
   {
    "label": "加装包",
-   "items": 811,
-   "beans": 800,
-   "total": 808,
+   "items": 0,
+   "beans": 0,
+   "total": 0,
    "note": ""
   },
   {
@@ -77,9 +77,9 @@
   },
   {
    "label": "标准资费",
-   "items": 94,
-   "beans": 94,
-   "total": 94,
+   "items": 96,
+   "beans": 96,
+   "total": 96,
    "note": ""
   }
  ],
@@ -90,8 +90,7 @@
    "311"
   ],
   "report_prefixes": [
-   "HE",
-   "JT"
+   "HE"
   ],
   "type_options": [
    "套餐",
@@ -101,5 +100,8 @@
    "标准资费"
   ]
  },
- "failure_reasons": []
+ "failure_reasons": [
+  "categories_covered: 发现 5 个分类，其中有效 4；异常: []",
+  "no_abnormal_drop: 上次 2424 条 → 本次 1616 条（下降 808 条 / 33%）"
+ ]
 }
