@@ -1,6 +1,6 @@
 {
  "operator": "cucc",
- "generated_at": "2026-12-18T23:19:10+0000",
+ "generated_at": "2026-12-19T22:43:22+0000",
  "overall": "PASS",
  "item_count": 1752,
  "previous_count": 1752,
@@ -55,14 +55,14 @@
   },
   {
    "category": "套餐>宽带",
-   "expected": 34,
-   "collected": 34,
+   "expected": 25,
+   "collected": 25,
    "error": ""
   },
   {
    "category": "套餐>固话",
-   "expected": 6,
-   "collected": 6,
+   "expected": 3,
+   "collected": 3,
    "error": ""
   },
   {
@@ -73,8 +73,8 @@
   },
   {
    "category": "加装包>流量包",
-   "expected": 66,
-   "collected": 66,
+   "expected": 68,
+   "collected": 68,
    "error": ""
   },
   {
@@ -85,14 +85,14 @@
   },
   {
    "category": "加装包>语音包",
-   "expected": 17,
-   "collected": 17,
+   "expected": 19,
+   "collected": 19,
    "error": ""
   },
   {
    "category": "加装包>权益包",
-   "expected": 40,
-   "collected": 40,
+   "expected": 44,
+   "collected": 44,
    "error": ""
   },
   {
@@ -103,14 +103,14 @@
   },
   {
    "category": "加装包>其他",
-   "expected": 48,
-   "collected": 48,
+   "expected": 67,
+   "collected": 67,
    "error": ""
   },
   {
    "category": "营销活动>促销",
-   "expected": 108,
-   "collected": 108,
+   "expected": 81,
+   "collected": 81,
    "error": ""
   },
   {
@@ -145,8 +145,8 @@
   },
   {
    "category": "标准资费>标准资费",
-   "expected": 0,
-   "collected": 0,
+   "expected": 12,
+   "collected": 12,
    "error": ""
   },
   {
