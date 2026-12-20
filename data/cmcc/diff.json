@@ -1,144 +1,22 @@
 {
- "generated_at": "2026-12-19T23:12:05+0000",
+ "generated_at": "2026-12-20T23:30:26+0000",
  "current_count": 2421,
- "previous_count": 2424,
+ "previous_count": 2421,
  "added": {
-  "count": 2,
-  "items": [
-   {
-    "tariff_id": "CMCC-24HE200657",
-    "name": "100元光猫调测",
-    "category": "标准资费"
-   },
-   {
-    "tariff_id": "CMCC-24HE200663",
-    "name": "10GPON光猫调测费（100元）_新装宽带",
-    "category": "标准资费"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "removed": {
-  "count": 5,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE202558",
-    "name": "心级服务3GB流量包（张家口）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE203235",
-    "name": "5元3GB流量日包",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE203236",
-    "name": "10元10GB流量日包",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE203237",
-    "name": "20元15G流量7天包",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE201452",
-    "name": "家保保（2027）",
-    "category": "加装包"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "modified": {
-  "count": 12,
-  "items": [
-   {
-    "tariff_id": "CMCC-26HE200397",
-    "name": "衡水10元宽带月包",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200677",
-    "name": "衡水千兆提速体验包",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200741",
-    "name": "石家庄1元110GB流量回馈包",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200746",
-    "name": "石家庄1元600分钟语音回馈包",
-    "category": "加装包",
-    "fields": [
-     "validity",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE200747",
-    "name": "石家庄1元450分钟语音回馈包",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200750",
-    "name": "石家庄1元300分钟语音回馈包",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200751",
-    "name": "石家庄1元60GB流量回馈包",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200752",
-    "name": "石家庄1元140GB流量回馈包",
-    "category": "加装包",
-    "fields": [
-     "validity",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201167",
-    "name": "衡水校园千兆提速包",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE201503",
-    "name": "咪咕游戏主机会员畅享版150元",
-    "category": "加装包",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201506",
-    "name": "咪咕游戏主机会员畅享版100元",
-    "category": "加装包",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201508",
-    "name": "咪咕游戏主机会员畅享版200元",
-    "category": "加装包",
-    "fields": [
-     "description"
-    ]
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 2407
+  "count": 2421
  },
- "has_change": true,
- "status": "CHANGED"
+ "has_change": false,
+ "status": "NO_CHANGE"
 }

@@ -1,6 +1,6 @@
 {
  "operator": "cucc",
- "generated_at": "2026-12-19T22:43:22+0000",
+ "generated_at": "2026-12-20T23:01:46+0000",
  "overall": "PASS",
  "item_count": 1752,
  "previous_count": 1752,
@@ -49,8 +49,8 @@
  "category_results": [
   {
    "category": "套餐>移网",
-   "expected": 60,
-   "collected": 60,
+   "expected": 59,
+   "collected": 59,
    "error": ""
   },
   {
@@ -67,14 +67,14 @@
   },
   {
    "category": "套餐>融合",
-   "expected": 92,
-   "collected": 92,
+   "expected": 86,
+   "collected": 86,
    "error": ""
   },
   {
    "category": "加装包>流量包",
-   "expected": 68,
-   "collected": 68,
+   "expected": 67,
+   "collected": 67,
    "error": ""
   },
   {
@@ -85,8 +85,8 @@
   },
   {
    "category": "加装包>语音包",
-   "expected": 19,
-   "collected": 19,
+   "expected": 18,
+   "collected": 18,
    "error": ""
   },
   {
@@ -97,8 +97,8 @@
   },
   {
    "category": "加装包>新业务",
-   "expected": 80,
-   "collected": 80,
+   "expected": 79,
+   "collected": 79,
    "error": ""
   },
   {
@@ -109,8 +109,8 @@
   },
   {
    "category": "营销活动>促销",
-   "expected": 81,
-   "collected": 81,
+   "expected": 76,
+   "collected": 76,
    "error": ""
   },
   {
@@ -151,20 +151,20 @@
   },
   {
    "category": "停售套餐>套餐",
-   "expected": 616,
-   "collected": 616,
+   "expected": 623,
+   "collected": 623,
    "error": ""
   },
   {
    "category": "停售套餐>加装包",
-   "expected": 372,
-   "collected": 372,
+   "expected": 375,
+   "collected": 375,
    "error": ""
   },
   {
    "category": "停售套餐>营销活动",
-   "expected": 179,
-   "collected": 179,
+   "expected": 184,
+   "collected": 184,
    "error": ""
   },
   {

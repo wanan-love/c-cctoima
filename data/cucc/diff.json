@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:12:05+0000",
+ "generated_at": "2026-12-20T23:30:26+0000",
  "current_count": 1752,
  "previous_count": 1752,
  "added": {
@@ -11,376 +11,57 @@
   "items": []
  },
  "modified": {
-  "count": 89,
+  "count": 15,
   "items": [
-   {
-    "tariff_id": "CUCC-24HE300034",
-    "name": "客户维系7折优惠包12个月（河北）",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-24HE300160",
-    "name": "2022客户回馈-20元赠费包(立即生效)(6个月)(河北)",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300162",
-    "name": "2022客户回馈-20元200分钟语音包(立即生效)(6个月)(河北)",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300164",
-    "name": "2022客户回馈-10元赠费包(立即生效)(6个月)(河北)",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300166",
-    "name": "2022客户回馈-10元100分钟语音包(立即生效)(6个月)(河北)",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300168",
-    "name": "2022客户回馈-30元赠费包(立即生效)(6个月)(河北)",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300170",
-    "name": "2022客户回馈-30元10GB流量包(立即生效)(6个月)(河北)",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300172",
-    "name": "2022客户回馈-6元赠费包(立即生效)(6个月)(河北)",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300174",
-    "name": "2022客户回馈-6元2GB流量包(立即生效)(6个月)(河北)",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300199",
-    "name": "6.6元3GB特惠3天包（4）（河北）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-24HE300200",
-    "name": "6.6元3GB特惠3天包（3）（河北）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-24HE300213",
-    "name": "2022客户回馈-存费送费合约存50元送30元(次月生效)(6个月)(河北)",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300219",
-    "name": "单宽存600元赠送60元-12个月（河北）",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-24HE300220",
-    "name": "单宽存300元赠送30元-12个月（河北）",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-24HE300221",
-    "name": "单宽存1200元赠送120元-12个月（河北）",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-24HE300222",
-    "name": "单宽存1000元赠送100元-12个月（河北）",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-24HE300404",
-    "name": "沃派5G冬奥49元（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-24HE300405",
-    "name": "沃派5G冬奥39元（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-24HE300406",
-    "name": "沃派5G冬奥29元（河北）",
-    "category": "套餐",
-    "fields": []
-   },
    {
     "tariff_id": "CUCC-24HE300432",
     "name": "畅爽冰激凌5G套餐999元（基础版）",
-    "category": "套餐",
-    "fields": []
+    "category": "停售套餐",
+    "fields": [
+     "category",
+     "subcategory"
+    ]
    },
    {
     "tariff_id": "CUCC-24HE300433",
     "name": "畅爽冰激凌5G套餐799元（基础版）",
-    "category": "套餐",
-    "fields": []
+    "category": "停售套餐",
+    "fields": [
+     "category",
+     "subcategory"
+    ]
    },
    {
     "tariff_id": "CUCC-24HE300434",
     "name": "畅爽冰激凌5G套餐599元（基础版）",
-    "category": "套餐",
-    "fields": []
+    "category": "停售套餐",
+    "fields": [
+     "category",
+     "subcategory"
+    ]
    },
    {
     "tariff_id": "CUCC-24HE300601",
     "name": "0元200分钟全国主叫语音包（24个月）（河北）",
-    "category": "营销活动",
-    "fields": []
+    "category": "停售套餐",
+    "fields": [
+     "category",
+     "subcategory"
+    ]
    },
    {
     "tariff_id": "CUCC-24HE300678",
     "name": "5G副卡基本套餐(尊享服务)",
-    "category": "套餐",
-    "fields": []
+    "category": "停售套餐",
+    "fields": [
+     "category",
+     "subcategory"
+    ]
    },
    {
     "tariff_id": "CUCC-25HE300379",
     "name": "0元800分钟国内语音包（河北）",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300484",
-    "name": "500M包1年720元（河北）",
-    "category": "标准资费",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300534",
-    "name": "300M包3年1440元（河北）",
-    "category": "标准资费",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300543",
-    "name": "300M包月80元（河北）",
-    "category": "标准资费",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300544",
-    "name": "300M包1年480元（河北）",
-    "category": "标准资费",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300549",
-    "name": "1200元包年宽带-1000M（河北）",
-    "category": "标准资费",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300560",
-    "name": "300M包2年1100元（河北）",
-    "category": "标准资费",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300562",
-    "name": "960元包年宽带-500M（河北）",
-    "category": "标准资费",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300567",
-    "name": "1000M包月100元（河北）",
-    "category": "标准资费",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300600",
-    "name": "30元减免服务月包6个月（河北）-立即生效",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300607",
-    "name": "畅越感知提升专享叠加包10元5G流量200分钟语音（河北）-次月生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300608",
-    "name": "畅越感知提升专享叠加包10元12G流量300分钟语音（河北）-次月生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300609",
-    "name": "畅越感知提升专享叠加包10元16G流量250分钟语音（河北）-次月生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300610",
-    "name": "畅越感知提升专享叠加包10元15G流量200分钟语音（河北）-次月生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300611",
-    "name": "畅越感知提升专享叠加包10元20G流量100分钟语音（河北）-次月生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300612",
-    "name": "畅越感知提升专享叠加包10元25G流量200分钟语音（河北）-次月生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300613",
-    "name": "畅越感知提升专享叠加包10元35G流量400分钟语音（河北）-次月生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300614",
-    "name": "畅越感知提升专享叠加包10元40G流量500分钟语音（河北）-次月生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300616",
-    "name": "畅越感知提升专享叠加包10元150G流量900分钟语音（河北）-次月生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300663",
-    "name": "联通智家畅越全屋光宽带专享权益合约 12 个月(河北)-次月生效",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300664",
-    "name": "Ai外卖卡12元1200分钟国内语音包-1个月（河北）-立即生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300665",
-    "name": "Ai外卖卡35元350G流量-1个月（河北）-立即生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300666",
-    "name": "Ai外卖卡47元赠费包-1个月（河北）-立即生效",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300708",
-    "name": "畅越优选流量10元赠费包3个月（河北）-立即生效",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300790",
-    "name": "300M包1年 600元（河北）",
-    "category": "标准资费",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300808",
-    "name": "FTTR专用0元1500M宽带提速包（河北）",
-    "category": "加装包",
-    "fields": [
-     "description",
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300812",
-    "name": "4G达量限速套餐30元/月FTTR主光猫长期有效(河北)-立即生效",
-    "category": "加装包",
+    "category": "停售套餐",
     "fields": [
      "category",
      "subcategory"
@@ -389,46 +70,43 @@
    {
     "tariff_id": "CUCC-25HE300895",
     "name": "0元200分钟全国语音包（河北）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300906",
-    "name": "5G升级包29元10G（智慧沃家共享版）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300917",
-    "name": "联通看家7天回看(2T云存储版)10元-产品超市(河北)",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300918",
-    "name": "沃家神眼产品存储7天包月",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300922",
-    "name": "联通看家7天事件云存储9元/月-移网-立即生效",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE300990",
-    "name": "畅越云智光宽带看家礼盒(河北)-立即生效",
-    "category": "加装包",
+    "category": "停售套餐",
     "fields": [
      "category",
      "subcategory"
     ]
    },
    {
-    "tariff_id": "CUCC-25HE300991",
-    "name": "畅越云智看家礼盒（河北）-立即生效",
-    "category": "加装包",
+    "tariff_id": "CUCC-25HE300906",
+    "name": "5G升级包29元10G（智慧沃家共享版）",
+    "category": "停售套餐",
+    "fields": [
+     "category",
+     "subcategory"
+    ]
+   },
+   {
+    "tariff_id": "CUCC-25HE300917",
+    "name": "联通看家7天回看(2T云存储版)10元-产品超市(河北)",
+    "category": "停售套餐",
+    "fields": [
+     "category",
+     "subcategory"
+    ]
+   },
+   {
+    "tariff_id": "CUCC-25HE300918",
+    "name": "沃家神眼产品存储7天包月",
+    "category": "停售套餐",
+    "fields": [
+     "category",
+     "subcategory"
+    ]
+   },
+   {
+    "tariff_id": "CUCC-25HE300922",
+    "name": "联通看家7天事件云存储9元/月-移网-立即生效",
+    "category": "停售套餐",
     "fields": [
      "category",
      "subcategory"
@@ -437,55 +115,7 @@
    {
     "tariff_id": "CUCC-25HE301022",
     "name": "宽带1000M提速包9.9元/月（河北）-立即生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE301024",
-    "name": "畅越云智畅享版通通影音礼盒(河北)-立即生效",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301025",
-    "name": "畅越云智畅享版通通看家礼盒（河北）-立即生效",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301026",
-    "name": "畅越云智通通云盘礼盒(河北)-立即生效",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301031",
-    "name": "30元10天流量翻倍享30GB（河北）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE301034",
-    "name": "客户回馈预存240元赠会员权益有效期12个月(河北)-立即生效",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301035",
-    "name": "客户回馈预存120元赠会员权益有效期6个月(河北)-立即生效",
-    "category": "加装包",
+    "category": "停售套餐",
     "fields": [
      "category",
      "subcategory"
@@ -494,172 +124,25 @@
    {
     "tariff_id": "CUCC-25HE301081",
     "name": "联通智家5G套餐799套内5G主卡（河北）",
-    "category": "套餐",
-    "fields": []
+    "category": "停售套餐",
+    "fields": [
+     "category",
+     "subcategory"
+    ]
    },
    {
     "tariff_id": "CUCC-25HE301082",
     "name": "联通智家5G套餐999套内5G主卡（河北）",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-25HE301134",
-    "name": "畅越云智云龙基础双看家礼盒（河北）-立即生效",
-    "category": "加装包",
+    "category": "停售套餐",
     "fields": [
      "category",
      "subcategory"
     ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301135",
-    "name": "畅越云智WiFi联通组网（河北）-立即生效",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301202",
-    "name": "畅越优选权益酷享短剧25元/月(河北)-立即生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300087",
-    "name": "沃派云智套餐39元(河北)",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300088",
-    "name": "沃派云智套餐49元(河北)",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300279",
-    "name": "客户回馈预存120元赠中国石油权益有效期6个月(河北)-立即生效",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300280",
-    "name": "客户回馈预存240元赠中国石油权益有效期12个月(河北)-立即生效",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300325",
-    "name": "手机版UniAI服务-39元/月（12个月）（河北）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300326",
-    "name": "手机版UniAI服务-59元/月（12个月）（河北）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300333",
-    "name": "畅越优选66元/季中石油超值权益流量组合包(河北)-立即生效",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300339",
-    "name": "手机版UniAI服务-30元/月（河北）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300340",
-    "name": "手机版UniAI服务-45元/月（河北）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300341",
-    "name": "手机版UniAI服务-60元/月（河北）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300342",
-    "name": "手机版UniAI服务-15元/月（河北）",
-    "category": "加装包",
-    "fields": []
    },
    {
     "tariff_id": "CUCC-26HE300385",
     "name": "联通5G视联网套餐50元2026(河北)",
-    "category": "套餐",
-    "fields": []
-   },
-   {
-    "tariff_id": "CUCC-26HE300433",
-    "name": "畅越升级生活权益包36个月（河北）",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300434",
-    "name": "畅越升级黄金权益包36个月（河北）",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300435",
-    "name": "畅越升级钻石权益包36个月（河北）",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300436",
-    "name": "畅越升级白金权益包36个月（河北）",
-    "category": "加装包",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300454",
-    "name": "河北固话县城及农村电话-15元/月",
-    "category": "标准资费",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300455",
-    "name": "河北固话省辖市（除石家庄外本地网市区）-18元/月",
-    "category": "标准资费",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300456",
-    "name": "河北固话省会城市（石家庄市区）-20元/月",
-    "category": "标准资费",
+    "category": "停售套餐",
     "fields": [
      "category",
      "subcategory"
@@ -668,7 +151,7 @@
   ]
  },
  "unchanged": {
-  "count": 1663
+  "count": 1737
  },
  "has_change": true,
  "status": "CHANGED"
