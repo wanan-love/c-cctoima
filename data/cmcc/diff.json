@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:30:26+0000",
+ "generated_at": "2026-12-22T02:26:51+0000",
  "current_count": 2421,
  "previous_count": 2421,
  "added": {
@@ -11,12 +11,88 @@
   "items": []
  },
  "modified": {
-  "count": 0,
-  "items": []
+  "count": 7,
+  "items": [
+   {
+    "tariff_id": "CMCC-24HE200720",
+    "name": "0元语音版机顶盒安装服务费(利旧)",
+    "category": "标准资费",
+    "fields": [
+     "price",
+     "validity",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-24HE200722",
+    "name": "0元语音版机顶盒安装服务费",
+    "category": "标准资费",
+    "fields": [
+     "price",
+     "validity",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201197",
+    "name": "邢台爱家光网服务分月版-冀享专属",
+    "category": "套餐",
+    "fields": [
+     "traffic",
+     "sms",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201199",
+    "name": "邢台爱家光网服务预存版-冀享专属",
+    "category": "套餐",
+    "fields": [
+     "traffic",
+     "sms",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201523",
+    "name": "邢台安心看家组网礼包-WIFI7预存版-冀享专属",
+    "category": "套餐",
+    "fields": [
+     "price",
+     "traffic",
+     "sms",
+     "validity",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201524",
+    "name": "邢台智能组网服务（后置2026）-冀享专属",
+    "category": "套餐",
+    "fields": [
+     "traffic",
+     "sms",
+     "validity",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201525",
+    "name": "2026邢台移动看家室内安防基础版—冀享专属",
+    "category": "套餐",
+    "fields": [
+     "traffic",
+     "sms",
+     "description"
+    ]
+   }
+  ]
  },
  "unchanged": {
-  "count": 2421
+  "count": 2414
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }

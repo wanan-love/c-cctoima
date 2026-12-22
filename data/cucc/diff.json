@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:30:26+0000",
+ "generated_at": "2026-12-22T02:26:52+0000",
  "current_count": 1752,
  "previous_count": 1752,
  "added": {
@@ -11,138 +11,24 @@
   "items": []
  },
  "modified": {
-  "count": 15,
+  "count": 3,
   "items": [
    {
-    "tariff_id": "CUCC-24HE300432",
-    "name": "畅爽冰激凌5G套餐999元（基础版）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
+    "tariff_id": "CUCC-24HE300238",
+    "name": "1000M宽带提速包(30元/月)[河北]",
+    "category": "加装包",
+    "fields": []
    },
    {
-    "tariff_id": "CUCC-24HE300433",
-    "name": "畅爽冰激凌5G套餐799元（基础版）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
+    "tariff_id": "CUCC-24HE300239",
+    "name": "20元千兆宽带(1000M)提速包（河北）",
+    "category": "加装包",
+    "fields": []
    },
    {
-    "tariff_id": "CUCC-24HE300434",
-    "name": "畅爽冰激凌5G套餐599元（基础版）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300601",
-    "name": "0元200分钟全国主叫语音包（24个月）（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300678",
-    "name": "5G副卡基本套餐(尊享服务)",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300379",
-    "name": "0元800分钟国内语音包（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300895",
-    "name": "0元200分钟全国语音包（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300906",
-    "name": "5G升级包29元10G（智慧沃家共享版）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300917",
-    "name": "联通看家7天回看(2T云存储版)10元-产品超市(河北)",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300918",
-    "name": "沃家神眼产品存储7天包月",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300922",
-    "name": "联通看家7天事件云存储9元/月-移网-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301022",
-    "name": "宽带1000M提速包9.9元/月（河北）-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301081",
-    "name": "联通智家5G套餐799套内5G主卡（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301082",
-    "name": "联通智家5G套餐999套内5G主卡（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300385",
-    "name": "联通5G视联网套餐50元2026(河北)",
-    "category": "停售套餐",
+    "tariff_id": "CUCC-25HE300975",
+    "name": "畅越智慧家庭云智专用30元赠费包36个月（河北）-次月生效",
+    "category": "加装包",
     "fields": [
      "category",
      "subcategory"
@@ -151,7 +37,7 @@
   ]
  },
  "unchanged": {
-  "count": 1737
+  "count": 1749
  },
  "has_change": true,
  "status": "CHANGED"
