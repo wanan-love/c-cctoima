@@ -1,10 +1,21 @@
 {
- "generated_at": "2026-12-23T00:28:47+0000",
- "current_count": 1752,
+ "generated_at": "2026-12-24T00:22:41+0000",
+ "current_count": 1754,
  "previous_count": 1752,
  "added": {
-  "count": 0,
-  "items": []
+  "count": 2,
+  "items": [
+   {
+    "tariff_id": "CUCC-26HE300459",
+    "name": "国内套外流量放心用附加产品流量单价10元/GB",
+    "category": "标准资费"
+   },
+   {
+    "tariff_id": "CUCC-26HE300460",
+    "name": "20元冰激凌家庭套餐赠费包（二年）次月生效（河北）",
+    "category": "停售套餐"
+   }
+  ]
  },
  "removed": {
   "count": 0,
@@ -17,6 +28,6 @@
  "unchanged": {
   "count": 1752
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }

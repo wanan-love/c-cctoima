@@ -1,167 +1,76 @@
 {
- "generated_at": "2026-12-23T00:28:47+0000",
+ "generated_at": "2026-12-24T00:22:41+0000",
  "current_count": 2412,
- "previous_count": 2421,
+ "previous_count": 2412,
  "added": {
   "count": 0,
   "items": []
  },
  "removed": {
-  "count": 9,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE200508",
-    "name": "爱家音箱10寸版",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-25HE202562",
-    "name": "康养遥控器（IPTV版）",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-25HE202830",
-    "name": "机顶盒安装服务-12个月",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-25HE202831",
-    "name": "机顶盒安装服务-24个月",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-25HE202898",
-    "name": "音箱移动高清全站包",
-    "category": "营销活动"
-   },
-   {
-    "tariff_id": "CMCC-25HE202899",
-    "name": "音箱移动高清全站尊享包",
-    "category": "营销活动"
-   },
-   {
-    "tariff_id": "CMCC-25HE203036",
-    "name": "插入式机顶盒安装服务-现金版",
-    "category": "营销活动"
-   },
-   {
-    "tariff_id": "CMCC-25HE203037",
-    "name": "插入式机顶盒安装服务-划拨版",
-    "category": "营销活动"
-   },
-   {
-    "tariff_id": "CMCC-26HE200891",
-    "name": "AI灵犀屏尊享包-安防(冀享专属)",
-    "category": "套餐"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "modified": {
-  "count": 12,
+  "count": 5,
   "items": [
    {
-    "tariff_id": "CMCC-26HE201115",
-    "name": "0元反诈保障体验包",
-    "category": "营销活动",
-    "fields": [
-     "validity"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201116",
-    "name": "0元意外保障体验包",
-    "category": "营销活动",
-    "fields": [
-     "validity"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201117",
-    "name": "0元家庭保障体验包",
-    "category": "营销活动",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE201184",
-    "name": "雾影猎人游戏豪华版CDKEY",
-    "category": "加装包",
-    "fields": [
-     "validity",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201185",
-    "name": "双影奇境CDKEY",
-    "category": "加装包",
-    "fields": [
-     "validity",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201186",
-    "name": "雾影猎人游戏标准版",
-    "category": "加装包",
-    "fields": [
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201192",
-    "name": "雾影猎人游戏豪华版CDKEY优惠版",
-    "category": "加装包",
-    "fields": [
-     "validity",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201206",
-    "name": "雾影猎人游戏豪华版CDKEY专享版",
-    "category": "加装包",
-    "fields": [
-     "validity",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201502",
-    "name": "咪咕影之刃零专属福利",
+    "tariff_id": "CMCC-26HE200244",
+    "name": "权益池福袋产品（话费支付版-50000元档）",
     "category": "加装包",
     "fields": [
      "price",
-     "description"
+     "description",
+     "category"
     ]
    },
    {
-    "tariff_id": "CMCC-26HE201504",
-    "name": "咪咕游戏主机会员畅享版150元-两个月体验",
+    "tariff_id": "CMCC-26HE200245",
+    "name": "权益池福袋产品（话费支付版-10000元档）",
     "category": "加装包",
     "fields": [
-     "description"
+     "price",
+     "traffic",
+     "description",
+     "category"
     ]
    },
    {
-    "tariff_id": "CMCC-26HE201505",
-    "name": "咪咕游戏主机会员畅享版100元-两个月体验",
+    "tariff_id": "CMCC-26HE200246",
+    "name": "权益池福袋产品（话费支付版-2000元档）",
     "category": "加装包",
     "fields": [
-     "description"
+     "price",
+     "traffic",
+     "description",
+     "category"
     ]
    },
    {
-    "tariff_id": "CMCC-26HE201507",
-    "name": "咪咕游戏主机会员畅享版200元-两个月体验",
+    "tariff_id": "CMCC-26HE200247",
+    "name": "权益池福袋产品（话费支付版-30000元档）",
     "category": "加装包",
     "fields": [
-     "description"
+     "price",
+     "traffic",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE200248",
+    "name": "权益池福袋产品（话费支付版-5000元档）",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "traffic",
+     "description",
+     "category"
     ]
    }
   ]
  },
  "unchanged": {
-  "count": 2400
+  "count": 2407
  },
  "has_change": true,
  "status": "CHANGED"

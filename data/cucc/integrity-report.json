@@ -1,8 +1,8 @@
 {
  "operator": "cucc",
- "generated_at": "2026-12-23T00:05:46+0000",
+ "generated_at": "2026-12-23T23:59:14+0000",
  "overall": "PASS",
- "item_count": 1752,
+ "item_count": 1754,
  "previous_count": 1752,
  "checks": [
   {
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "1752 条；name 覆盖 1752/1752，details 覆盖 1752/1752（阈值 0.95）"
+   "detail": "1754 条；name 覆盖 1754/1754，details 覆盖 1754/1754（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 1752 条 → 本次 1752 条（下降 0 条 / 0%）"
+   "detail": "上次 1752 条 → 本次 1754 条（下降 -2 条 / -0%）"
   }
  ],
  "category_results": [
@@ -145,8 +145,8 @@
   },
   {
    "category": "标准资费>标准资费",
-   "expected": 12,
-   "collected": 12,
+   "expected": 13,
+   "collected": 13,
    "error": ""
   },
   {
@@ -163,8 +163,8 @@
   },
   {
    "category": "停售套餐>营销活动",
-   "expected": 184,
-   "collected": 184,
+   "expected": 185,
+   "collected": 185,
    "error": ""
   },
   {
