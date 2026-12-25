@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:22:41+0000",
+ "generated_at": "2026-12-25T00:19:22+0000",
  "current_count": 744,
  "previous_count": 744,
  "added": {
@@ -11,12 +11,34 @@
   "items": []
  },
  "modified": {
-  "count": 0,
-  "items": []
+  "count": 3,
+  "items": [
+   {
+    "tariff_id": "CTCC-24HE102228",
+    "name": "量子密话功能（含20G定向流量）-30元包月",
+    "category": "加装包",
+    "fields": [
+     "eligibility",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CTCC-25HE100086",
+    "name": "天翼云电脑标准版",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CTCC-26HE100065",
+    "name": "天翼云电脑精英版",
+    "category": "加装包",
+    "fields": []
+   }
+  ]
  },
  "unchanged": {
-  "count": 744
+  "count": 741
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }

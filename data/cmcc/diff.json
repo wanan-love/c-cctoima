@@ -1,76 +1,113 @@
 {
- "generated_at": "2026-12-24T00:22:41+0000",
- "current_count": 2412,
+ "generated_at": "2026-12-25T00:19:22+0000",
+ "current_count": 2402,
  "previous_count": 2412,
  "added": {
-  "count": 0,
-  "items": []
- },
- "removed": {
-  "count": 0,
-  "items": []
- },
- "modified": {
-  "count": 5,
+  "count": 4,
   "items": [
    {
-    "tariff_id": "CMCC-26HE200244",
-    "name": "权益池福袋产品（话费支付版-50000元档）",
-    "category": "加装包",
-    "fields": [
-     "price",
-     "description",
-     "category"
-    ]
+    "tariff_id": "CMCC-26HE201565",
+    "name": "咪咕游戏主机会员畅享版150元-三个月体验",
+    "category": "加装包"
    },
    {
-    "tariff_id": "CMCC-26HE200245",
-    "name": "权益池福袋产品（话费支付版-10000元档）",
-    "category": "加装包",
-    "fields": [
-     "price",
-     "traffic",
-     "description",
-     "category"
-    ]
+    "tariff_id": "CMCC-26HE201566",
+    "name": "咪咕游戏主机会员畅享版200元-六个月体验",
+    "category": "加装包"
    },
    {
-    "tariff_id": "CMCC-26HE200246",
-    "name": "权益池福袋产品（话费支付版-2000元档）",
-    "category": "加装包",
-    "fields": [
-     "price",
-     "traffic",
-     "description",
-     "category"
-    ]
+    "tariff_id": "CMCC-26HE201567",
+    "name": "咪咕游戏主机会员畅享版200元-三个月体验",
+    "category": "加装包"
    },
    {
-    "tariff_id": "CMCC-26HE200247",
-    "name": "权益池福袋产品（话费支付版-30000元档）",
-    "category": "加装包",
-    "fields": [
-     "price",
-     "traffic",
-     "description",
-     "category"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE200248",
-    "name": "权益池福袋产品（话费支付版-5000元档）",
-    "category": "加装包",
-    "fields": [
-     "price",
-     "traffic",
-     "description",
-     "category"
-    ]
+    "tariff_id": "CMCC-26HE201568",
+    "name": "咪咕游戏主机会员畅享版100元-三个月体验",
+    "category": "加装包"
    }
   ]
  },
+ "removed": {
+  "count": 14,
+  "items": [
+   {
+    "tariff_id": "CMCC-25HE200450",
+    "name": "新版老客户升级99尊享60GB流量（36个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE200456",
+    "name": "新版老客户升级79尊享45GB流量（36个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE203347",
+    "name": "10元80分钟通话包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE203348",
+    "name": "20元200分钟通话包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200036",
+    "name": "60元600分钟通话半年包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200201",
+    "name": "综合意外家庭版权益包36个月-冀享专属",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200331",
+    "name": "意外宝个人版",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200335",
+    "name": "意外宝家庭版",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200336",
+    "name": "问诊宝",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200373",
+    "name": "综合意外个人版权益包36个月-冀享专属",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200404",
+    "name": "全家乐5元版（享全国亲情网费用减免）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201450",
+    "name": "健康宝（60岁及以上）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201451",
+    "name": "宠保保（2027）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201453",
+    "name": "健康宝（60岁以下）",
+    "category": "加装包"
+   }
+  ]
+ },
+ "modified": {
+  "count": 0,
+  "items": []
+ },
  "unchanged": {
-  "count": 2407
+  "count": 2398
  },
  "has_change": true,
  "status": "CHANGED"
