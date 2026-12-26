@@ -1,45 +1,22 @@
 {
- "generated_at": "2026-12-26T00:11:40+0000",
+ "generated_at": "2026-12-26T23:40:03+0000",
  "current_count": 745,
- "previous_count": 744,
+ "previous_count": 745,
  "added": {
-  "count": 1,
-  "items": [
-   {
-    "tariff_id": "CTCC-25HE100390",
-    "name": "积分到期提醒标识包",
-    "category": "加装包"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "removed": {
   "count": 0,
   "items": []
  },
  "modified": {
-  "count": 2,
-  "items": [
-   {
-    "tariff_id": "CTCC-26HE100128",
-    "name": "客户回馈-话费补贴20元（2个月）",
-    "category": "营销活动",
-    "fields": [
-     "eligibility"
-    ]
-   },
-   {
-    "tariff_id": "CTCC-26HE100134",
-    "name": "客户回馈-话费补贴10元（2个月）",
-    "category": "营销活动",
-    "fields": [
-     "eligibility"
-    ]
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 742
+  "count": 745
  },
- "has_change": true,
- "status": "CHANGED"
+ "has_change": false,
+ "status": "NO_CHANGE"
 }

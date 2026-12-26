@@ -1,182 +1,76 @@
 {
- "generated_at": "2026-12-26T00:11:40+0000",
+ "generated_at": "2026-12-26T23:40:03+0000",
  "current_count": 2412,
- "previous_count": 2402,
+ "previous_count": 2412,
  "added": {
-  "count": 10,
-  "items": [
-   {
-    "tariff_id": "CMCC-26HE201569",
-    "name": "AI云盘白银会员（鼠标）-冀享专属全额预存",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE201570",
-    "name": "AI黄金会员（耳机）-冀享专属半预存",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE201571",
-    "name": "AI钻石会员（录音卡片）-冀享专属半预存",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE201572",
-    "name": "AI黄金会员（耳机）-冀享专属0预存",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE201573",
-    "name": "AI云盘白银会员（鼠标）-冀享专属半预存",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE201574",
-    "name": "AI黄金会员（耳机）-冀享专属全额预存",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE201575",
-    "name": "AI钻石会员（录音卡片）-冀享专属0预存",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE201576",
-    "name": "AI云盘白银会员（鼠标）-冀享专属0预存",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE201577",
-    "name": "AI钻石会员（录音卡片）-冀享专属全额预存",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CMCC-26HE201578",
-    "name": "AI灵犀屏智享焕新包安防-冀享专属",
-    "category": "套餐"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "removed": {
   "count": 0,
   "items": []
  },
  "modified": {
-  "count": 13,
+  "count": 9,
   "items": [
    {
-    "tariff_id": "CMCC-25HE201016",
-    "name": "爱家TV少儿VIP-2个月",
-    "category": "标准资费",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-25HE201018",
-    "name": "爱家TV影视VIP-2个月",
-    "category": "标准资费",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-25HE201204",
-    "name": "爱家TV少儿VIP",
+    "tariff_id": "CMCC-25HE200943",
+    "name": "车主权益大礼包99元档",
     "category": "加装包",
     "fields": []
    },
    {
-    "tariff_id": "CMCC-25HE201205",
-    "name": "爱家TV影视VIP",
+    "tariff_id": "CMCC-25HE200944",
+    "name": "车主权益大礼包199元档",
     "category": "加装包",
     "fields": []
    },
    {
-    "tariff_id": "CMCC-25HE201352",
-    "name": "IPTV体育VIP-12个月",
+    "tariff_id": "CMCC-26HE200838",
+    "name": "功能副卡电费10元包（12个月）",
     "category": "加装包",
-    "fields": [
-     "price",
-     "description"
-    ]
+    "fields": []
    },
    {
-    "tariff_id": "CMCC-25HE201353",
-    "name": "IPTV娱乐VIP-12个月",
+    "tariff_id": "CMCC-26HE200839",
+    "name": "功能副卡电费10元包12个月-冀享专属",
     "category": "加装包",
-    "fields": [
-     "price",
-     "description"
-    ]
+    "fields": []
    },
    {
-    "tariff_id": "CMCC-25HE201355",
-    "name": "IPTV教育VIP-12个月",
+    "tariff_id": "CMCC-26HE200851",
+    "name": "公交通勤副卡权益包（12个月）",
     "category": "加装包",
-    "fields": [
-     "price",
-     "description"
-    ]
+    "fields": []
    },
    {
-    "tariff_id": "CMCC-25HE201356",
-    "name": "IPTV少儿VIP-12个月",
+    "tariff_id": "CMCC-26HE200852",
+    "name": "公交通勤副卡权益包12个月-冀享专属",
     "category": "加装包",
-    "fields": [
-     "price",
-     "description"
-    ]
+    "fields": []
    },
    {
-    "tariff_id": "CMCC-25HE201357",
-    "name": "IPTV影视VIP-12个月",
+    "tariff_id": "CMCC-26HE200853",
+    "name": "中石油加油副卡权益包（12个月）",
     "category": "加装包",
-    "fields": [
-     "price",
-     "description"
-    ]
+    "fields": []
    },
    {
-    "tariff_id": "CMCC-26HE201543",
-    "name": "邢台家财流量融合包",
+    "tariff_id": "CMCC-26HE200854",
+    "name": "中石油加油副卡权益包12个月-冀享专属",
     "category": "加装包",
-    "fields": [
-     "price",
-     "traffic",
-     "description"
-    ]
+    "fields": []
    },
    {
-    "tariff_id": "CMCC-26HE201544",
-    "name": "邢台健康宝流量版（60岁以下）",
+    "tariff_id": "CMCC-26HE201204",
+    "name": "10元随心选权益包_39悦享专属",
     "category": "加装包",
-    "fields": [
-     "price",
-     "traffic",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201545",
-    "name": "邢台数字流量融合季包",
-    "category": "加装包",
-    "fields": [
-     "price",
-     "traffic",
-     "description"
-    ]
-   },
-   {
-    "tariff_id": "CMCC-26HE201546",
-    "name": "邢台健康宝流量版（60岁及以上）",
-    "category": "加装包",
-    "fields": [
-     "price",
-     "traffic",
-     "description"
-    ]
+    "fields": []
    }
   ]
  },
  "unchanged": {
-  "count": 2389
+  "count": 2403
  },
  "has_change": true,
  "status": "CHANGED"
