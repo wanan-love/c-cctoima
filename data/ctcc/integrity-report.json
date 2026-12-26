@@ -1,8 +1,8 @@
 {
  "operator": "ctcc",
- "generated_at": "2026-12-24T23:50:37+0000",
+ "generated_at": "2026-12-25T23:38:08+0000",
  "overall": "PASS",
- "item_count": 744,
+ "item_count": 745,
  "previous_count": 744,
  "checks": [
   {
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "744 条；name 覆盖 744/744，details 覆盖 744/744（阈值 0.95）"
+   "detail": "745 条；name 覆盖 745/745，details 覆盖 745/745（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 744 条 → 本次 744 条（下降 0 条 / 0%）"
+   "detail": "上次 744 条 → 本次 745 条（下降 -1 条 / -0%）"
   }
  ],
  "category_results": [
@@ -55,8 +55,8 @@
   },
   {
    "category": "加装包",
-   "expected": 462,
-   "collected": 462,
+   "expected": 463,
+   "collected": 463,
    "error": ""
   },
   {

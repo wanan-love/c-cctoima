@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:19:22+0000",
+ "generated_at": "2026-12-26T00:11:40+0000",
  "current_count": 145,
  "previous_count": 145,
  "added": {
@@ -11,12 +11,21 @@
   "items": []
  },
  "modified": {
-  "count": 0,
-  "items": []
+  "count": 1,
+  "items": [
+   {
+    "tariff_id": "CBN-26HE500019",
+    "name": "充30元返30元",
+    "category": "营销活动",
+    "fields": [
+     "price"
+    ]
+   }
+  ]
  },
  "unchanged": {
-  "count": 145
+  "count": 144
  },
- "has_change": false,
- "status": "NO_CHANGE"
+ "has_change": true,
+ "status": "CHANGED"
 }

@@ -1,113 +1,182 @@
 {
- "generated_at": "2026-12-25T00:19:22+0000",
- "current_count": 2402,
- "previous_count": 2412,
+ "generated_at": "2026-12-26T00:11:40+0000",
+ "current_count": 2412,
+ "previous_count": 2402,
  "added": {
-  "count": 4,
+  "count": 10,
   "items": [
    {
-    "tariff_id": "CMCC-26HE201565",
-    "name": "咪咕游戏主机会员畅享版150元-三个月体验",
-    "category": "加装包"
+    "tariff_id": "CMCC-26HE201569",
+    "name": "AI云盘白银会员（鼠标）-冀享专属全额预存",
+    "category": "套餐"
    },
    {
-    "tariff_id": "CMCC-26HE201566",
-    "name": "咪咕游戏主机会员畅享版200元-六个月体验",
-    "category": "加装包"
+    "tariff_id": "CMCC-26HE201570",
+    "name": "AI黄金会员（耳机）-冀享专属半预存",
+    "category": "套餐"
    },
    {
-    "tariff_id": "CMCC-26HE201567",
-    "name": "咪咕游戏主机会员畅享版200元-三个月体验",
-    "category": "加装包"
+    "tariff_id": "CMCC-26HE201571",
+    "name": "AI钻石会员（录音卡片）-冀享专属半预存",
+    "category": "套餐"
    },
    {
-    "tariff_id": "CMCC-26HE201568",
-    "name": "咪咕游戏主机会员畅享版100元-三个月体验",
-    "category": "加装包"
+    "tariff_id": "CMCC-26HE201572",
+    "name": "AI黄金会员（耳机）-冀享专属0预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201573",
+    "name": "AI云盘白银会员（鼠标）-冀享专属半预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201574",
+    "name": "AI黄金会员（耳机）-冀享专属全额预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201575",
+    "name": "AI钻石会员（录音卡片）-冀享专属0预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201576",
+    "name": "AI云盘白银会员（鼠标）-冀享专属0预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201577",
+    "name": "AI钻石会员（录音卡片）-冀享专属全额预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201578",
+    "name": "AI灵犀屏智享焕新包安防-冀享专属",
+    "category": "套餐"
    }
   ]
  },
  "removed": {
-  "count": 14,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE200450",
-    "name": "新版老客户升级99尊享60GB流量（36个月）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE200456",
-    "name": "新版老客户升级79尊享45GB流量（36个月）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE203347",
-    "name": "10元80分钟通话包",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-25HE203348",
-    "name": "20元200分钟通话包",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE200036",
-    "name": "60元600分钟通话半年包",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE200201",
-    "name": "综合意外家庭版权益包36个月-冀享专属",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE200331",
-    "name": "意外宝个人版",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE200335",
-    "name": "意外宝家庭版",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE200336",
-    "name": "问诊宝",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE200373",
-    "name": "综合意外个人版权益包36个月-冀享专属",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE200404",
-    "name": "全家乐5元版（享全国亲情网费用减免）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE201450",
-    "name": "健康宝（60岁及以上）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE201451",
-    "name": "宠保保（2027）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CMCC-26HE201453",
-    "name": "健康宝（60岁以下）",
-    "category": "加装包"
-   }
-  ]
- },
- "modified": {
   "count": 0,
   "items": []
  },
+ "modified": {
+  "count": 13,
+  "items": [
+   {
+    "tariff_id": "CMCC-25HE201016",
+    "name": "爱家TV少儿VIP-2个月",
+    "category": "标准资费",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201018",
+    "name": "爱家TV影视VIP-2个月",
+    "category": "标准资费",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201204",
+    "name": "爱家TV少儿VIP",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201205",
+    "name": "爱家TV影视VIP",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CMCC-25HE201352",
+    "name": "IPTV体育VIP-12个月",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201353",
+    "name": "IPTV娱乐VIP-12个月",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201355",
+    "name": "IPTV教育VIP-12个月",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201356",
+    "name": "IPTV少儿VIP-12个月",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE201357",
+    "name": "IPTV影视VIP-12个月",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201543",
+    "name": "邢台家财流量融合包",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "traffic",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201544",
+    "name": "邢台健康宝流量版（60岁以下）",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "traffic",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201545",
+    "name": "邢台数字流量融合季包",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "traffic",
+     "description"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-26HE201546",
+    "name": "邢台健康宝流量版（60岁及以上）",
+    "category": "加装包",
+    "fields": [
+     "price",
+     "traffic",
+     "description"
+    ]
+   }
+  ]
+ },
  "unchanged": {
-  "count": 2398
+  "count": 2389
  },
  "has_change": true,
  "status": "CHANGED"
