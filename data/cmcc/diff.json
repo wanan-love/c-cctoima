@@ -1,76 +1,47 @@
 {
- "generated_at": "2026-12-26T23:40:03+0000",
- "current_count": 2412,
+ "generated_at": "2026-12-28T00:04:10+0000",
+ "current_count": 2417,
  "previous_count": 2412,
  "added": {
-  "count": 0,
-  "items": []
+  "count": 5,
+  "items": [
+   {
+    "tariff_id": "CMCC-25HE200450",
+    "name": "新版老客户升级99尊享60GB流量（36个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE200456",
+    "name": "新版老客户升级79尊享45GB流量（36个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE202863",
+    "name": "新版老客户升级39尊享20GB流量（36个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE202864",
+    "name": "新版老客户升级29尊享15GB流量（36个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200036",
+    "name": "60元600分钟通话半年包",
+    "category": "加装包"
+   }
+  ]
  },
  "removed": {
   "count": 0,
   "items": []
  },
  "modified": {
-  "count": 9,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE200943",
-    "name": "车主权益大礼包99元档",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-25HE200944",
-    "name": "车主权益大礼包199元档",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200838",
-    "name": "功能副卡电费10元包（12个月）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200839",
-    "name": "功能副卡电费10元包12个月-冀享专属",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200851",
-    "name": "公交通勤副卡权益包（12个月）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200852",
-    "name": "公交通勤副卡权益包12个月-冀享专属",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200853",
-    "name": "中石油加油副卡权益包（12个月）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE200854",
-    "name": "中石油加油副卡权益包12个月-冀享专属",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CMCC-26HE201204",
-    "name": "10元随心选权益包_39悦享专属",
-    "category": "加装包",
-    "fields": []
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 2403
+  "count": 2412
  },
  "has_change": true,
  "status": "CHANGED"
