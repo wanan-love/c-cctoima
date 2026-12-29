@@ -1,8 +1,8 @@
 {
  "operator": "ctcc",
- "generated_at": "2026-12-27T23:22:54+0000",
+ "generated_at": "2026-12-29T02:40:42+0000",
  "overall": "PASS",
- "item_count": 745,
+ "item_count": 746,
  "previous_count": 745,
  "checks": [
   {
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "745 条；name 覆盖 745/745，details 覆盖 745/745（阈值 0.95）"
+   "detail": "746 条；name 覆盖 746/746，details 覆盖 746/746（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 745 条 → 本次 745 条（下降 0 条 / 0%）"
+   "detail": "上次 745 条 → 本次 746 条（下降 -1 条 / -0%）"
   }
  ],
  "category_results": [
@@ -61,8 +61,8 @@
   },
   {
    "category": "营销活动",
-   "expected": 213,
-   "collected": 213,
+   "expected": 214,
+   "collected": 214,
    "error": ""
   },
   {
