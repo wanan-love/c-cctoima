@@ -1,9 +1,9 @@
 {
  "operator": "ctcc",
- "generated_at": "2026-12-29T02:40:42+0000",
+ "generated_at": "2026-12-30T01:14:42+0000",
  "overall": "PASS",
- "item_count": 746,
- "previous_count": 745,
+ "item_count": 755,
+ "previous_count": 746,
  "checks": [
   {
    "check": "province_hebei",
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "746 条；name 覆盖 746/746，details 覆盖 746/746（阈值 0.95）"
+   "detail": "755 条；name 覆盖 755/755，details 覆盖 755/755（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,20 +43,20 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 745 条 → 本次 746 条（下降 -1 条 / -0%）"
+   "detail": "上次 746 条 → 本次 755 条（下降 -9 条 / -1%）"
   }
  ],
  "category_results": [
   {
    "category": "套餐",
-   "expected": 69,
-   "collected": 69,
+   "expected": 72,
+   "collected": 72,
    "error": ""
   },
   {
    "category": "加装包",
-   "expected": 463,
-   "collected": 463,
+   "expected": 469,
+   "collected": 469,
    "error": ""
   },
   {

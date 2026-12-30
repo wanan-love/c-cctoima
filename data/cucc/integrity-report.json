@@ -1,8 +1,8 @@
 {
  "operator": "cucc",
- "generated_at": "2026-12-29T02:56:33+0000",
- "overall": "FAIL",
- "item_count": 686,
+ "generated_at": "2026-12-30T01:04:42+0000",
+ "overall": "PASS",
+ "item_count": 1524,
  "previous_count": 1754,
  "checks": [
   {
@@ -18,17 +18,17 @@
   {
    "check": "categories_covered",
    "status": "PASS",
-   "detail": "发现 22 个分类，其中有效 22；异常: ['套餐>移网', '套餐>宽带', '套餐>固话', '套餐>融合', '加装包>流量包']"
+   "detail": "发现 22 个分类，其中有效 22；异常: []"
   },
   {
    "check": "official_totals",
-   "status": "FAIL",
-   "detail": "加装包>新业务: 39/79; 加装包>其他: 38/68; 营销活动>促销: 40/71; 营销活动>合约: 13/33"
+   "status": "PASS",
+   "detail": "全部分类数量与官方声明一致（22 分类）"
   },
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "686 条；name 覆盖 686/686，details 覆盖 686/686（阈值 0.95）"
+   "detail": "1524 条；name 覆盖 1524/1524，details 覆盖 1524/1524（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -37,111 +37,111 @@
   },
   {
    "check": "no_severe_errors",
-   "status": "FAIL",
-   "detail": "采集错误 13 条: operateData 加装包>新业务 p2: HTTP 0; operateData 加装包>新业务 p4: HTTP 0; operateData 加装包>新业务 p5: HTTP 0"
+   "status": "PASS",
+   "detail": "无采集错误"
   },
   {
    "check": "no_abnormal_drop",
-   "status": "FAIL",
-   "detail": "上次 1754 条 → 本次 686 条（下降 1068 条 / 61%）"
+   "status": "PASS",
+   "detail": "上次 1754 条 → 本次 1524 条（下降 230 条 / 13%）"
   }
  ],
  "category_results": [
   {
    "category": "套餐>移网",
-   "expected": 0,
-   "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "expected": 59,
+   "collected": 59,
+   "error": ""
   },
   {
    "category": "套餐>宽带",
-   "expected": 0,
-   "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "expected": 25,
+   "collected": 25,
+   "error": ""
   },
   {
    "category": "套餐>固话",
-   "expected": 0,
-   "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "expected": 3,
+   "collected": 3,
+   "error": ""
   },
   {
    "category": "套餐>融合",
-   "expected": 0,
-   "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "expected": 86,
+   "collected": 86,
+   "error": ""
   },
   {
    "category": "加装包>流量包",
-   "expected": 0,
-   "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "expected": 55,
+   "collected": 55,
+   "error": ""
   },
   {
    "category": "加装包>短信包",
-   "expected": 0,
-   "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "expected": 1,
+   "collected": 1,
+   "error": ""
   },
   {
    "category": "加装包>语音包",
-   "expected": 0,
-   "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "expected": 18,
+   "collected": 18,
+   "error": ""
   },
   {
    "category": "加装包>权益包",
-   "expected": 0,
-   "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "expected": 42,
+   "collected": 42,
+   "error": ""
   },
   {
    "category": "加装包>新业务",
    "expected": 79,
-   "collected": 39,
+   "collected": 79,
    "error": ""
   },
   {
    "category": "加装包>其他",
    "expected": 68,
-   "collected": 38,
+   "collected": 68,
    "error": ""
   },
   {
    "category": "营销活动>促销",
    "expected": 71,
-   "collected": 40,
+   "collected": 71,
    "error": ""
   },
   {
    "category": "营销活动>合约",
    "expected": 33,
-   "collected": 13,
+   "collected": 33,
    "error": ""
   },
   {
    "category": "港澳台/国际资费>国际/港澳台加装包",
    "expected": 0,
    "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "error": ""
   },
   {
    "category": "港澳台/国际资费>国际/港澳台移网套餐",
    "expected": 0,
    "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "error": ""
   },
   {
    "category": "港澳台/国际资费>国际/港澳台融合套餐",
    "expected": 0,
    "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "error": ""
   },
   {
    "category": "港澳台/国际资费>国际/港澳台标准资费",
    "expected": 0,
    "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "error": ""
   },
   {
    "category": "标准资费>标准资费",
@@ -151,9 +151,9 @@
   },
   {
    "category": "停售套餐>套餐",
-   "expected": 0,
-   "collected": 0,
-   "error": "threeLevelName HTTP 0"
+   "expected": 428,
+   "collected": 428,
+   "error": ""
   },
   {
    "category": "停售套餐>加装包",
@@ -319,9 +319,5 @@
    }
   ]
  },
- "failure_reasons": [
-  "official_totals: 加装包>新业务: 39/79; 加装包>其他: 38/68; 营销活动>促销: 40/71; 营销活动>合约: 13/33",
-  "no_severe_errors: 采集错误 13 条: operateData 加装包>新业务 p2: HTTP 0; operateData 加装包>新业务 p4: HTTP 0; operateData 加装包>新业务 p5: HTTP 0",
-  "no_abnormal_drop: 上次 1754 条 → 本次 686 条（下降 1068 条 / 61%）"
- ]
+ "failure_reasons": []
 }
