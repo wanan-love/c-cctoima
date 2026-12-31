@@ -1,9 +1,9 @@
 {
  "operator": "ctcc",
- "generated_at": "2026-12-30T01:14:42+0000",
+ "generated_at": "2026-12-31T00:44:01+0000",
  "overall": "PASS",
  "item_count": 755,
- "previous_count": 746,
+ "previous_count": 755,
  "checks": [
   {
    "check": "province_hebei",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 746 条 → 本次 755 条（下降 -9 条 / -1%）"
+   "detail": "上次 755 条 → 本次 755 条（下降 0 条 / 0%）"
   }
  ],
  "category_results": [

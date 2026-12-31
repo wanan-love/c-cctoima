@@ -1,9 +1,9 @@
 {
  "operator": "cucc",
- "generated_at": "2026-12-30T01:04:42+0000",
+ "generated_at": "2026-12-31T00:48:09+0000",
  "overall": "PASS",
- "item_count": 1524,
- "previous_count": 1754,
+ "item_count": 1525,
+ "previous_count": 1524,
  "checks": [
   {
    "check": "province_hebei",
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "1524 条；name 覆盖 1524/1524，details 覆盖 1524/1524（阈值 0.95）"
+   "detail": "1525 条；name 覆盖 1525/1525，details 覆盖 1525/1525（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 1754 条 → 本次 1524 条（下降 230 条 / 13%）"
+   "detail": "上次 1524 条 → 本次 1525 条（下降 -1 条 / -0%）"
   }
  ],
  "category_results": [
@@ -97,8 +97,8 @@
   },
   {
    "category": "加装包>新业务",
-   "expected": 79,
-   "collected": 79,
+   "expected": 80,
+   "collected": 80,
    "error": ""
   },
   {

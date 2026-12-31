@@ -1,71 +1,77 @@
 {
- "generated_at": "2026-12-30T01:47:05+0000",
+ "generated_at": "2026-12-31T01:17:44+0000",
  "current_count": 755,
- "previous_count": 746,
+ "previous_count": 755,
  "added": {
-  "count": 9,
-  "items": [
-   {
-    "tariff_id": "CTCC-24HE101868",
-    "name": "外籍15天卡（125元）",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CTCC-24HE101869",
-    "name": "外籍30天卡（195元）",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CTCC-24HE101870",
-    "name": "外籍7天卡（85元）",
-    "category": "套餐"
-   },
-   {
-    "tariff_id": "CTCC-24HE102197",
-    "name": "畅享（十全十美）20元副卡功能费",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CTCC-24HE102219",
-    "name": "画面异常巡检（天翼看家版）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CTCC-24HE102234",
-    "name": "区域入侵（天翼看家版）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CTCC-24HE102262",
-    "name": "时光缩影8小时版（天翼看家版）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CTCC-24HE102263",
-    "name": "时光缩影全天版（天翼看家版）",
-    "category": "加装包"
-   },
-   {
-    "tariff_id": "CTCC-26HE100235",
-    "name": "促销-电视会员包年（169元）",
-    "category": "加装包"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "removed": {
   "count": 0,
   "items": []
  },
  "modified": {
-  "count": 1,
+  "count": 10,
   "items": [
    {
-    "tariff_id": "CTCC-25HE100390",
-    "name": "积分到期提醒标识包",
+    "tariff_id": "CTCC-24HE102281",
+    "name": "天翼云电脑标准版（省内）",
     "category": "加装包",
-    "fields": [
-     "price"
-    ]
+    "fields": []
+   },
+   {
+    "tariff_id": "CTCC-24HE102282",
+    "name": "天翼云电脑精英版（省内）",
+    "category": "加装包",
+    "fields": []
+   },
+   {
+    "tariff_id": "CTCC-25HE100030",
+    "name": "【分月转兑】公众-存量-线上缴1000元回馈-转兑（201810）",
+    "category": "营销活动",
+    "fields": []
+   },
+   {
+    "tariff_id": "CTCC-25HE100037",
+    "name": "【分月转兑】公众-存量-线上缴600元回馈-转兑（201810）",
+    "category": "营销活动",
+    "fields": []
+   },
+   {
+    "tariff_id": "CTCC-25HE100038",
+    "name": "【分月转兑】公众-存量-线上缴300元回馈-转兑（201810）",
+    "category": "营销活动",
+    "fields": []
+   },
+   {
+    "tariff_id": "CTCC-25HE100089",
+    "name": "视频彩铃心动会员折扣至0元",
+    "category": "营销活动",
+    "fields": []
+   },
+   {
+    "tariff_id": "CTCC-25HE100364",
+    "name": "促销-59元档套餐优惠至39元（立即生效）",
+    "category": "营销活动",
+    "fields": []
+   },
+   {
+    "tariff_id": "CTCC-25HE100373",
+    "name": "促销-79元档套餐优惠至49元（立即生效）",
+    "category": "营销活动",
+    "fields": []
+   },
+   {
+    "tariff_id": "CTCC-26HE100070",
+    "name": "智家产品话费补贴180元-36个月",
+    "category": "营销活动",
+    "fields": []
+   },
+   {
+    "tariff_id": "CTCC-26HE100148",
+    "name": "智家产品话费补贴360元-36个月",
+    "category": "营销活动",
+    "fields": []
    }
   ]
  },
