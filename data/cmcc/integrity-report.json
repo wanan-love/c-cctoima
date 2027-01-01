@@ -1,14 +1,14 @@
 {
  "operator": "cmcc",
- "generated_at": "2026-12-31T01:15:31+0000",
+ "generated_at": "2027-01-01T01:33:35+0000",
  "overall": "PASS",
- "item_count": 2422,
- "previous_count": 2417,
+ "item_count": 2344,
+ "previous_count": 2422,
  "checks": [
   {
    "check": "province_hebei",
    "status": "PASS",
-   "detail": "province_ok=True; evidence={\"prov_entry_text\": \"河北省\", \"api_province_codes\": [\"311\"], \"province_field_coverage\": 0.998, \"province_ok\": true}"
+   "detail": "province_ok=True; evidence={\"prov_entry_text\": \"河北省\", \"api_province_codes\": [\"311\"], \"province_field_coverage\": 0.997, \"province_ok\": true}"
   },
   {
    "check": "audience_personal",
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "2422 条；name 覆盖 2422/2422，details 覆盖 2422/2422（阈值 0.95）"
+   "detail": "2344 条；name 覆盖 2344/2344，details 覆盖 2344/2344（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,29 +43,29 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 2417 条 → 本次 2422 条（下降 -5 条 / -0%）"
+   "detail": "上次 2422 条 → 本次 2344 条（下降 78 条 / 3%）"
   }
  ],
  "category_results": [
   {
    "label": "套餐",
-   "items": 459,
-   "beans": 440,
-   "total": 456,
+   "items": 434,
+   "beans": 415,
+   "total": 432,
    "note": ""
   },
   {
    "label": "加装包",
-   "items": 896,
-   "beans": 885,
-   "total": 895,
+   "items": 891,
+   "beans": 880,
+   "total": 887,
    "note": ""
   },
   {
    "label": "营销活动",
-   "items": 971,
-   "beans": 971,
-   "total": 971,
+   "items": 930,
+   "beans": 930,
+   "total": 930,
    "note": ""
   },
   {
@@ -77,9 +77,9 @@
   },
   {
    "label": "标准资费",
-   "items": 99,
-   "beans": 99,
-   "total": 99,
+   "items": 92,
+   "beans": 92,
+   "total": 92,
    "note": ""
   }
  ],

@@ -248,31 +248,31 @@
      "count": 313
     }
    },
-   "last_sync": "2026-12-31T01:18:10+0000",
+   "last_sync": "2027-01-01T01:36:15+0000",
    "categories": {
     "加装包": {
      "note_id": "7501832154776802",
      "title": "河北电信_加装包（实时更新）",
-     "hash": "962fadd03aafe1c1399f0e4e28258fdef38a2ce5ab0141042979696746b221b9",
+     "hash": "1ed5cdd12559dc1ec85d10b9b236ffb4b7f29cba1f0c515bde3cafb4da9e8bf3",
      "count": 469,
-     "updates": 41,
-     "last_sync": "2026-12-31T01:18:04+0000"
+     "updates": 42,
+     "last_sync": "2027-01-01T01:36:05+0000"
     },
     "套餐": {
      "note_id": "7501832326747917",
      "title": "河北电信_套餐（实时更新）",
-     "hash": "03179bb4b230d0b290d4ed8b3debd2ea0d64a272ee2c133a09811a24a7f7e533",
-     "count": 72,
-     "updates": 16,
-     "last_sync": "2026-12-30T01:47:56+0000"
+     "hash": "125f01edc50f88e24d5af436c094e55eeb9b8ffe639f46faf76b30bfb66cf15a",
+     "count": 71,
+     "updates": 17,
+     "last_sync": "2027-01-01T01:36:09+0000"
     },
     "营销活动": {
      "note_id": "7501832507098936",
      "title": "河北电信_营销活动（实时更新）",
-     "hash": "cc772842a18d0997f1adfc04030f1a02845af6ed84ced972faa31b145bca5907",
+     "hash": "6f483dd43d643c2f4531ab721e72564057107cf796c5112fa33bb5a45f6e1cc5",
      "count": 214,
-     "updates": 30,
-     "last_sync": "2026-12-31T01:18:09+0000"
+     "updates": 31,
+     "last_sync": "2027-01-01T01:36:14+0000"
     }
    }
   }

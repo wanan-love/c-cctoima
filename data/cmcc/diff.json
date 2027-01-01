@@ -1,19 +1,234 @@
 {
- "generated_at": "2026-12-31T01:17:44+0000",
- "current_count": 2422,
- "previous_count": 2417,
+ "generated_at": "2027-01-01T01:35:44+0000",
+ "current_count": 2344,
+ "previous_count": 2422,
  "added": {
-  "count": 7,
+  "count": 8,
   "items": [
    {
-    "tariff_id": "CMCC-26HE200032",
-    "name": "30元15GB提速服务流量月包",
+    "tariff_id": "CMCC-25HE200450",
+    "name": "新版老客户升级99尊享60GB流量（36个月）",
     "category": "加装包"
    },
    {
-    "tariff_id": "CMCC-26HE200064",
-    "name": "2026移动看家室外安防球机半趸交—冀享专属",
+    "tariff_id": "CMCC-25HE201971",
+    "name": "校园5G通用流量（48个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE202009",
+    "name": "校园300分钟国内主叫优惠包（48个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE202711",
+    "name": "校园270G通用流量（48个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE202779",
+    "name": "校园入网套餐费打折优惠（2个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE202783",
+    "name": "校园35G通用流量（48个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200034",
+    "name": "120元1200分钟通话年包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200036",
+    "name": "60元600分钟通话半年包",
+    "category": "加装包"
+   }
+  ]
+ },
+ "removed": {
+  "count": 86,
+  "items": [
+   {
+    "tariff_id": "CMCC-24HE200657",
+    "name": "100元光猫调测",
+    "category": "标准资费"
+   },
+   {
+    "tariff_id": "CMCC-24HE200663",
+    "name": "10GPON光猫调测费（100元）_新装宽带",
+    "category": "标准资费"
+   },
+   {
+    "tariff_id": "CMCC-24HE200673",
+    "name": "0元提速至300M（限资费对位客户）",
+    "category": "标准资费"
+   },
+   {
+    "tariff_id": "CMCC-24HE201003",
+    "name": "0元15G咪咕视频流量",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-24HE201312",
+    "name": "石家庄电力优享包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-24HE201313",
+    "name": "地铁出行包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE200906",
+    "name": "石家庄中石油10元权益合约包(12个月)",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE201606",
+    "name": "云电脑服务三年（通用预存版2025）",
     "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE201608",
+    "name": "云电脑服务三年（云PAD预存版2025）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE201611",
+    "name": "云电脑服务两年（通用预存版2025）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE201612",
+    "name": "云电脑服务两年（云PAD预存版2025）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE201614",
+    "name": "云电脑服务两年（台式机预存版2025）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-25HE201786",
+    "name": "沧州华油尊享流量包-35G",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE201789",
+    "name": "沧州华油尊享礼包-32元（12个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE201793",
+    "name": "沧州华油尊享礼包-36元（24个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE201794",
+    "name": "沧州华油尊享礼包-20元（12个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE201795",
+    "name": "沧州华油尊享礼包-40元（24个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE201796",
+    "name": "沧州华油尊享礼包-36元（12个月）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE201963",
+    "name": "20元1500分钟全国语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE201964",
+    "name": "10元800分钟全国语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE201965",
+    "name": "5元500分钟全国语音包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE201979",
+    "name": "省内校园赠费特权包15元档（48个月）",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE202018",
+    "name": "0元光猫调测(利旧)",
+    "category": "标准资费"
+   },
+   {
+    "tariff_id": "CMCC-25HE202032",
+    "name": "10GPON新品设备（0元）_新装宽带",
+    "category": "标准资费"
+   },
+   {
+    "tariff_id": "CMCC-25HE202033",
+    "name": "0元光猫调测（专用）",
+    "category": "标准资费"
+   },
+   {
+    "tariff_id": "CMCC-25HE202034",
+    "name": "10GPON利旧设备（0元）_新装宽带",
+    "category": "标准资费"
+   },
+   {
+    "tariff_id": "CMCC-25HE202429",
+    "name": "0元200条短信包（24个月）",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE202663",
+    "name": "欢乐购PLUS会员-10元版（48个月）",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE202664",
+    "name": "欢乐购PLUS会员-10元版（36个月）",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE202665",
+    "name": "欢乐购PLUS会员-10元版（12个月）",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE202666",
+    "name": "欢乐购PLUS会员-10元版（24个月）",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE202876",
+    "name": "校园入网套餐费打折优惠（首月）",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE203094",
+    "name": "张家口5元咪咕视频钻石会员包",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-25HE203123",
+    "name": "综合意外保障-个人版24元年包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE203127",
+    "name": "综合意外保障-家庭版50元年包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-25HE203353",
+    "name": "移动优选PLUS会员年包99元档（新机）",
+    "category": "加装包"
    },
    {
     "tariff_id": "CMCC-26HE200067",
@@ -21,76 +236,356 @@
     "category": "套餐"
    },
    {
-    "tariff_id": "CMCC-26HE201583",
-    "name": "邢台机顶盒安装服务-150元（冀享专属）",
-    "category": "加装包"
+    "tariff_id": "CMCC-26HE200113",
+    "name": "预存50元话费活动",
+    "category": "营销活动"
    },
    {
-    "tariff_id": "CMCC-26HE201584",
-    "name": "邢台10GPON光猫安装服务-50元（冀享专属）",
-    "category": "加装包"
+    "tariff_id": "CMCC-26HE200114",
+    "name": "预存200元话费活动",
+    "category": "营销活动"
    },
    {
-    "tariff_id": "CMCC-26HE201585",
-    "name": "邢台机顶盒安装服务-80元（冀享专属）",
-    "category": "加装包"
+    "tariff_id": "CMCC-26HE200115",
+    "name": "预存100元话费活动",
+    "category": "营销活动"
    },
    {
-    "tariff_id": "CMCC-26HE201586",
-    "name": "邢台机顶盒安装服务-100元（冀享专属）",
-    "category": "加装包"
-   }
-  ]
- },
- "removed": {
-  "count": 2,
-  "items": [
-   {
-    "tariff_id": "CMCC-25HE202260",
-    "name": "云电脑服务两年（组合一体机-2025新）",
+    "tariff_id": "CMCC-26HE200595",
+    "name": "2026移动看家服务室内优享版-带屏—后",
     "category": "套餐"
    },
    {
-    "tariff_id": "CMCC-25HE202261",
-    "name": "云电脑服务三年（组合一体机-2025新）",
+    "tariff_id": "CMCC-26HE200673",
+    "name": "直播神器产品包36个月（趸交版）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE200678",
+    "name": "直播神器产品包120元档18个月（分月版）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE200679",
+    "name": "直播神器产品包24个月（趸交版）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE200680",
+    "name": "直播神器产品包18个月（趸交版）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE200681",
+    "name": "直播神器产品包60元档36个月（分月版）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE200682",
+    "name": "直播神器产品包90元档24个月（分月版）",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE200726",
+    "name": "石家庄超级SIM出行权益融合包流量版",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE200727",
+    "name": "石家庄超级SIM出行权益融合包出行版",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE200966",
+    "name": "张家口2026HDICT服务专属提速包",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE200974",
+    "name": "安防3天全天云存升级包",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201115",
+    "name": "0元反诈保障体验包",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201116",
+    "name": "0元意外保障体验包",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201117",
+    "name": "0元家庭保障体验包",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201152",
+    "name": "石家庄80元返费优惠2026版（36个月）",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201153",
+    "name": "石家庄100元返费优惠2026版（36个月）",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201154",
+    "name": "石家庄60元返费优惠2026版（36个月）",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201168",
+    "name": "衡水35元低消活动",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201169",
+    "name": "衡水15元低消活动",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201170",
+    "name": "衡水25元低消活动",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201182",
+    "name": "张家口2026年校园专属话费包",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201212",
+    "name": "移动优选PLUS会员5元月包（36个月-新机）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201232",
+    "name": "移动优选PLUS会员5元月包（24个月-新机）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201389",
+    "name": "2026年石家庄交话费赠礼回馈活动悦享档",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201390",
+    "name": "2026年石家庄交话费赠礼回馈活动臻享档",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201397",
+    "name": "2026年石家庄交话费赠礼回馈活动尊享档",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201398",
+    "name": "2026年石家庄交话费赠礼回馈活动盛享档",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201410",
+    "name": "2026年暖冬活动档次二",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201411",
+    "name": "2026年暖冬活动档次一",
+    "category": "营销活动"
+   },
+   {
+    "tariff_id": "CMCC-26HE201504",
+    "name": "咪咕游戏主机会员畅享版150元-两个月体验",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201505",
+    "name": "咪咕游戏主机会员畅享版100元-两个月体验",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201507",
+    "name": "咪咕游戏主机会员畅享版200元-两个月体验",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201509",
+    "name": "移动优选PLUS会员3元月包（24个月-新机）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201510",
+    "name": "移动优选PLUS会员3元月包（36个月-新机）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CMCC-26HE201511",
+    "name": "AI手机优选权益包（50元）-半预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201512",
+    "name": "AI手机优选权益包（50元）-全额预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201513",
+    "name": "AI手机优选权益包（50元）-0预存-冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201514",
+    "name": "AI手机优选权益包（50元）-半预存-冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201515",
+    "name": "AI手机优选权益包（50元）-全额预存-冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201516",
+    "name": "AI手机优选权益包（50元）-0预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201536",
+    "name": "AI手机基础权益包（40元）-0预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201537",
+    "name": "AI手机基础权益包（40元）-全额预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201538",
+    "name": "AI手机基础权益包（40元）-半预存",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201539",
+    "name": "AI手机基础权益包（40元）-0预存-冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201540",
+    "name": "AI手机基础权益包（40元）-全额预存-冀享专属",
+    "category": "套餐"
+   },
+   {
+    "tariff_id": "CMCC-26HE201541",
+    "name": "AI手机基础权益包（40元）-半预存-冀享专属",
     "category": "套餐"
    }
   ]
  },
  "modified": {
-  "count": 3,
+  "count": 10,
   "items": [
    {
-    "tariff_id": "CMCC-25HE203123",
-    "name": "综合意外保障-个人版24元年包",
+    "tariff_id": "CMCC-25HE200002",
+    "name": "河北旺铺号标准版",
     "category": "加装包",
     "fields": [
-     "price",
+     "validity",
      "description"
     ]
    },
    {
-    "tariff_id": "CMCC-25HE203127",
-    "name": "综合意外保障-家庭版50元年包",
+    "tariff_id": "CMCC-25HE201823",
+    "name": "金牌回馈产品24个月-套餐打折8折",
     "category": "加装包",
     "fields": [
-     "price",
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE202609",
+    "name": "河北移动2025校园手机宽带0元600M59元_3年",
+    "category": "标准资费",
+    "fields": [
      "description"
     ]
    },
    {
-    "tariff_id": "CMCC-26HE201419",
-    "name": "爱家生活-智能厨电30元包存量版 -冀享专属",
-    "category": "套餐",
+    "tariff_id": "CMCC-25HE203304",
+    "name": "金牌回馈产品12个月-套餐打折5折-新",
+    "category": "加装包",
     "fields": [
-     "price",
-     "description"
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE203310",
+    "name": "金牌回馈产品24个月-灵活话费包25元-新",
+    "category": "加装包",
+    "fields": [
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE203312",
+    "name": "金牌回馈产品24个月-套餐打折7折-新",
+    "category": "加装包",
+    "fields": [
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE203317",
+    "name": "金牌回馈产品24个月-灵活话费包10元-新",
+    "category": "加装包",
+    "fields": [
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE203318",
+    "name": "金牌回馈产品24个月-套餐打折6折-新",
+    "category": "加装包",
+    "fields": [
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE203319",
+    "name": "金牌回馈产品24个月-灵活话费包20元-新",
+    "category": "加装包",
+    "fields": [
+     "eligibility",
+     "description",
+     "category"
+    ]
+   },
+   {
+    "tariff_id": "CMCC-25HE203320",
+    "name": "金牌回馈产品24个月-灵活话费包15元-新",
+    "category": "加装包",
+    "fields": [
+     "eligibility",
+     "description",
+     "category"
     ]
    }
   ]
  },
  "unchanged": {
-  "count": 2412
+  "count": 2326
  },
  "has_change": true,
  "status": "CHANGED"

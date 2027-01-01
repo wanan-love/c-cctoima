@@ -1,8 +1,8 @@
 {
  "operator": "ctcc",
- "generated_at": "2026-12-31T00:44:01+0000",
+ "generated_at": "2027-01-01T01:08:32+0000",
  "overall": "PASS",
- "item_count": 755,
+ "item_count": 754,
  "previous_count": 755,
  "checks": [
   {
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "755 条；name 覆盖 755/755，details 覆盖 755/755（阈值 0.95）"
+   "detail": "754 条；name 覆盖 754/754，details 覆盖 754/754（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,14 +43,14 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 755 条 → 本次 755 条（下降 0 条 / 0%）"
+   "detail": "上次 755 条 → 本次 754 条（下降 1 条 / 0%）"
   }
  ],
  "category_results": [
   {
    "category": "套餐",
-   "expected": 72,
-   "collected": 72,
+   "expected": 71,
+   "collected": 71,
    "error": ""
   },
   {

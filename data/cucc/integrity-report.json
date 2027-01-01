@@ -1,9 +1,9 @@
 {
  "operator": "cucc",
- "generated_at": "2026-12-31T00:48:09+0000",
+ "generated_at": "2027-01-01T01:05:15+0000",
  "overall": "PASS",
- "item_count": 1525,
- "previous_count": 1524,
+ "item_count": 1523,
+ "previous_count": 1525,
  "checks": [
   {
    "check": "province_hebei",
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "1525 条；name 覆盖 1525/1525，details 覆盖 1525/1525（阈值 0.95）"
+   "detail": "1523 条；name 覆盖 1523/1523，details 覆盖 1523/1523（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,14 +43,14 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 1524 条 → 本次 1525 条（下降 -1 条 / -0%）"
+   "detail": "上次 1525 条 → 本次 1523 条（下降 2 条 / 0%）"
   }
  ],
  "category_results": [
   {
    "category": "套餐>移网",
-   "expected": 59,
-   "collected": 59,
+   "expected": 55,
+   "collected": 55,
    "error": ""
   },
   {
@@ -67,14 +67,14 @@
   },
   {
    "category": "套餐>融合",
-   "expected": 86,
-   "collected": 86,
+   "expected": 85,
+   "collected": 85,
    "error": ""
   },
   {
    "category": "加装包>流量包",
-   "expected": 55,
-   "collected": 55,
+   "expected": 54,
+   "collected": 54,
    "error": ""
   },
   {
@@ -85,14 +85,14 @@
   },
   {
    "category": "加装包>语音包",
-   "expected": 18,
-   "collected": 18,
+   "expected": 12,
+   "collected": 12,
    "error": ""
   },
   {
    "category": "加装包>权益包",
-   "expected": 42,
-   "collected": 42,
+   "expected": 40,
+   "collected": 40,
    "error": ""
   },
   {
@@ -103,20 +103,20 @@
   },
   {
    "category": "加装包>其他",
-   "expected": 68,
-   "collected": 68,
+   "expected": 62,
+   "collected": 62,
    "error": ""
   },
   {
    "category": "营销活动>促销",
-   "expected": 71,
-   "collected": 71,
+   "expected": 64,
+   "collected": 64,
    "error": ""
   },
   {
    "category": "营销活动>合约",
-   "expected": 33,
-   "collected": 33,
+   "expected": 29,
+   "collected": 29,
    "error": ""
   },
   {
@@ -151,20 +151,20 @@
   },
   {
    "category": "停售套餐>套餐",
-   "expected": 428,
-   "collected": 428,
+   "expected": 431,
+   "collected": 431,
    "error": ""
   },
   {
    "category": "停售套餐>加装包",
-   "expected": 359,
-   "collected": 359,
+   "expected": 374,
+   "collected": 374,
    "error": ""
   },
   {
    "category": "停售套餐>营销活动",
-   "expected": 184,
-   "collected": 184,
+   "expected": 195,
+   "collected": 195,
    "error": ""
   },
   {
