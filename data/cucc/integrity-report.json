@@ -1,9 +1,9 @@
 {
  "operator": "cucc",
- "generated_at": "2027-01-01T01:05:15+0000",
+ "generated_at": "2027-01-02T01:03:09+0000",
  "overall": "PASS",
- "item_count": 1523,
- "previous_count": 1525,
+ "item_count": 1517,
+ "previous_count": 1523,
  "checks": [
   {
    "check": "province_hebei",
@@ -28,7 +28,7 @@
   {
    "check": "detail_completeness",
    "status": "PASS",
-   "detail": "1523 条；name 覆盖 1523/1523，details 覆盖 1523/1523（阈值 0.95）"
+   "detail": "1517 条；name 覆盖 1517/1517，details 覆盖 1517/1517（阈值 0.95）"
   },
   {
    "check": "no_duplicates",
@@ -43,7 +43,7 @@
   {
    "check": "no_abnormal_drop",
    "status": "PASS",
-   "detail": "上次 1525 条 → 本次 1523 条（下降 2 条 / 0%）"
+   "detail": "上次 1523 条 → 本次 1517 条（下降 6 条 / 0%）"
   }
  ],
  "category_results": [
@@ -151,8 +151,8 @@
   },
   {
    "category": "停售套餐>套餐",
-   "expected": 431,
-   "collected": 431,
+   "expected": 425,
+   "collected": 425,
    "error": ""
   },
   {

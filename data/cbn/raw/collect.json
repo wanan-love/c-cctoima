@@ -1,6 +1,6 @@
 {
  "operator": "cbn",
- "collected_at": "2027-01-01T01:01:36+0000",
+ "collected_at": "2027-01-02T01:00:08+0000",
  "ok": false,
  "categories": [],
  "evidence": {},
@@ -8,6 +8,6 @@
   "qryAreaList 未捕获"
  ],
  "pages_visited": 0,
- "duration_s": 29.3,
+ "duration_s": 47.6,
  "items": []
 }

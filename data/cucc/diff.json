@@ -1,312 +1,52 @@
 {
- "generated_at": "2027-01-01T01:35:45+0000",
- "current_count": 1523,
- "previous_count": 1525,
+ "generated_at": "2027-01-02T01:25:05+0000",
+ "current_count": 1517,
+ "previous_count": 1523,
  "added": {
   "count": 0,
   "items": []
  },
  "removed": {
-  "count": 2,
+  "count": 6,
   "items": [
    {
-    "tariff_id": "CUCC-25HE300161",
-    "name": "冰激凌套餐199元U享合约优惠2910元活动36个月（河北）次月生效",
+    "tariff_id": "CUCC-25HE300131",
+    "name": "双终端活动50元U享升级包（河北）-次月生效",
     "category": "停售套餐"
    },
    {
-    "tariff_id": "CUCC-25HE300986",
-    "name": "U享合约（36个月）[2024河北专享600]",
+    "tariff_id": "CUCC-25HE300132",
+    "name": "双终端活动60元U享升级包（河北）-次月生效",
+    "category": "停售套餐"
+   },
+   {
+    "tariff_id": "CUCC-25HE300133",
+    "name": "双终端活动70元U享升级包（河北）-次月生效",
+    "category": "停售套餐"
+   },
+   {
+    "tariff_id": "CUCC-25HE300134",
+    "name": "双终端活动80元U享升级包（河北）-次月生效",
+    "category": "停售套餐"
+   },
+   {
+    "tariff_id": "CUCC-25HE300135",
+    "name": "双终端活动90元U享升级包（河北）-次月生效",
+    "category": "停售套餐"
+   },
+   {
+    "tariff_id": "CUCC-25HE300136",
+    "name": "双终端活动100元U享升级包（河北）-次月生效",
     "category": "停售套餐"
    }
   ]
  },
  "modified": {
-  "count": 31,
-  "items": [
-   {
-    "tariff_id": "CUCC-24HE300034",
-    "name": "客户维系7折优惠包12个月（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300219",
-    "name": "单宽存600元赠送60元-12个月（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300220",
-    "name": "单宽存300元赠送30元-12个月（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300221",
-    "name": "单宽存1200元赠送120元-12个月（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300222",
-    "name": "单宽存1000元赠送100元-12个月（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300404",
-    "name": "沃派5G冬奥49元（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300405",
-    "name": "沃派5G冬奥39元（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300425",
-    "name": "青春黄金会员10元月包-组合优惠版-次月（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300426",
-    "name": "青春黄金会员10元月包-组合优惠版-立即（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-24HE300442",
-    "name": "299直播专属套餐（5G）（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300664",
-    "name": "Ai外卖卡12元1200分钟国内语音包-1个月（河北）-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300665",
-    "name": "Ai外卖卡35元350G流量-1个月（河北）-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300666",
-    "name": "Ai外卖卡47元赠费包-1个月（河北）-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300981",
-    "name": "畅越升级权益会员专属年包(河北)-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE300982",
-    "name": "畅越升级权益会员专属年包(河北)-次月生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301095",
-    "name": "联通智家700分钟语音包有效期36个月（河北）-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301096",
-    "name": "联通智家1000分钟语音包有效期36个月（河北）-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301097",
-    "name": "联通智家1500分钟语音包有效期36个月（河北）-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301098",
-    "name": "联通智家2000分钟语音包有效期36个月（河北）-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301099",
-    "name": "联通智家2500分钟语音包有效期36个月（河北）-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301109",
-    "name": "FTTR调测费996元（主光猫）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301163",
-    "name": "5G 冰激凌FTTR 99元档专属30元赠费包36个月（河北）-立即生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-25HE301164",
-    "name": "5G冰激凌FTTR 99元档专属30元赠费包36个月（河北）-次月生效",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300087",
-    "name": "沃派云智套餐39元(河北)",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300088",
-    "name": "沃派云智套餐49元(河北)",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300325",
-    "name": "手机版UniAI服务-39元/月（12个月）（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300326",
-    "name": "手机版UniAI服务-59元/月（12个月）（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300339",
-    "name": "手机版UniAI服务-30元/月（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300340",
-    "name": "手机版UniAI服务-45元/月（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300341",
-    "name": "手机版UniAI服务-60元/月（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   },
-   {
-    "tariff_id": "CUCC-26HE300342",
-    "name": "手机版UniAI服务-15元/月（河北）",
-    "category": "停售套餐",
-    "fields": [
-     "category",
-     "subcategory"
-    ]
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 1492
+  "count": 1517
  },
  "has_change": true,
  "status": "CHANGED"

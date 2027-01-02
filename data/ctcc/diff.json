@@ -1,69 +1,47 @@
 {
- "generated_at": "2027-01-01T01:35:45+0000",
- "current_count": 754,
- "previous_count": 755,
+ "generated_at": "2027-01-02T01:25:05+0000",
+ "current_count": 749,
+ "previous_count": 754,
  "added": {
-  "count": 1,
-  "items": [
-   {
-    "tariff_id": "CTCC-24HE102187",
-    "name": "AI守护（天翼看家版）",
-    "category": "加装包"
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "removed": {
-  "count": 2,
+  "count": 5,
   "items": [
    {
-    "tariff_id": "CTCC-24HE101855",
-    "name": "家家乐-9元套餐-NGN【FTTH】（201811）",
-    "category": "套餐"
+    "tariff_id": "CTCC-24HE102534",
+    "name": "权益功能包-升级版",
+    "category": "加装包"
    },
    {
-    "tariff_id": "CTCC-26HE100249",
-    "name": "公众-租机标识-36个月",
+    "tariff_id": "CTCC-24HE102536",
+    "name": "出行权益包20元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102537",
+    "name": "美食权益包20元",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102548",
+    "name": "20G权益流量畅享包（翼生活）",
+    "category": "加装包"
+   },
+   {
+    "tariff_id": "CTCC-24HE102549",
+    "name": "5G流量权益轻享包（翼生活）",
     "category": "加装包"
    }
   ]
  },
  "modified": {
-  "count": 5,
-  "items": [
-   {
-    "tariff_id": "CTCC-24HE100138",
-    "name": "副卡功能费优惠可选包（优惠至0元）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-24HE102162",
-    "name": "10元副卡功能费包",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-24HE102492",
-    "name": "5G流量权益轻享包",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-26HE100046",
-    "name": "副卡功能费优惠可选包（优惠至10元）",
-    "category": "加装包",
-    "fields": []
-   },
-   {
-    "tariff_id": "CTCC-26HE100109",
-    "name": "促销-套餐优惠（139元套餐优惠至129元）（次月生效）",
-    "category": "营销活动",
-    "fields": []
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "unchanged": {
-  "count": 748
+  "count": 749
  },
  "has_change": true,
  "status": "CHANGED"

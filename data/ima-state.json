@@ -248,15 +248,15 @@
      "count": 313
     }
    },
-   "last_sync": "2027-01-01T01:36:15+0000",
+   "last_sync": "2027-01-02T01:25:27+0000",
    "categories": {
     "加装包": {
      "note_id": "7501832154776802",
      "title": "河北电信_加装包（实时更新）",
-     "hash": "1ed5cdd12559dc1ec85d10b9b236ffb4b7f29cba1f0c515bde3cafb4da9e8bf3",
-     "count": 469,
-     "updates": 42,
-     "last_sync": "2027-01-01T01:36:05+0000"
+     "hash": "49ad56f6e96c74bfe2615f3f1267576fd772b33683f186fb5d61aff4f1eab3c3",
+     "count": 464,
+     "updates": 43,
+     "last_sync": "2027-01-02T01:25:26+0000"
     },
     "套餐": {
      "note_id": "7501832326747917",
